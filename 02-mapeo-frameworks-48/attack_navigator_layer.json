@@ -1,0 +1,1795 @@
+{
+  "name": "Anthropic Cybersecurity Skills - Cobertura MITRE ATT&CK (818 skills)",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Mapa de calor generado automaticamente en el Punto 48 del Proyecto Final (URP)",
+  "sorting": 3,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": true,
+    "showName": true
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T0801",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0807",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0809",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0811",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0814",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0816",
+      "score": 32,
+      "comment": "Cubierta por 32 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0830",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0831",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0832",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0836",
+      "score": 22,
+      "comment": "Cubierta por 22 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0846",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0853",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0859",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0882",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0888",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1001.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003",
+      "score": 59,
+      "comment": "Cubierta por 59 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 14,
+      "comment": "Cubierta por 14 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.002",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.006",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 36,
+      "comment": "Cubierta por 36 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1006",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1008",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1011.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1012",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1014",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021",
+      "score": 35,
+      "comment": "Cubierta por 35 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 8,
+      "comment": "Cubierta por 8 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.007",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1025",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 58,
+      "comment": "Cubierta por 58 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.002",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.006",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.010",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036",
+      "score": 34,
+      "comment": "Cubierta por 34 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1037.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1040",
+      "score": 46,
+      "comment": "Cubierta por 46 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1041",
+      "score": 13,
+      "comment": "Cubierta por 13 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 96,
+      "comment": "Cubierta por 96 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1047",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 24,
+      "comment": "Cubierta por 24 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1049",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1052.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.003",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 10,
+      "comment": "Cubierta por 10 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055",
+      "score": 72,
+      "comment": "Cubierta por 72 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.012",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056",
+      "score": 12,
+      "comment": "Cubierta por 12 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1057",
+      "score": 49,
+      "comment": "Cubierta por 49 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 170,
+      "comment": "Cubierta por 170 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 26,
+      "comment": "Cubierta por 26 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.004",
+      "score": 19,
+      "comment": "Cubierta por 19 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.005",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.007",
+      "score": 73,
+      "comment": "Cubierta por 73 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 52,
+      "comment": "Cubierta por 52 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070",
+      "score": 44,
+      "comment": "Cubierta por 44 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.006",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.008",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071",
+      "score": 60,
+      "comment": "Cubierta por 60 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 37,
+      "comment": "Cubierta por 37 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.004",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074",
+      "score": 19,
+      "comment": "Cubierta por 19 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074.001",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 223,
+      "comment": "Cubierta por 223 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.004",
+      "score": 92,
+      "comment": "Cubierta por 92 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 46,
+      "comment": "Cubierta por 46 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 93,
+      "comment": "Cubierta por 93 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.002",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.004",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1091",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1095",
+      "score": 10,
+      "comment": "Cubierta por 10 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 30,
+      "comment": "Cubierta por 30 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.001",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.003",
+      "score": 7,
+      "comment": "Cubierta por 7 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.005",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.006",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.007",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1102",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 11,
+      "comment": "Cubierta por 11 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1106",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 51,
+      "comment": "Cubierta por 51 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.003",
+      "score": 8,
+      "comment": "Cubierta por 8 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.004",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1112",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114.002",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1119",
+      "score": 21,
+      "comment": "Cubierta por 21 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1133",
+      "score": 8,
+      "comment": "Cubierta por 8 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1134",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1135",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1136",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1137.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1140",
+      "score": 21,
+      "comment": "Cubierta por 21 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1185",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1187",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 235,
+      "comment": "Cubierta por 235 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195",
+      "score": 28,
+      "comment": "Cubierta por 28 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195.001",
+      "score": 7,
+      "comment": "Cubierta por 7 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195.002",
+      "score": 7,
+      "comment": "Cubierta por 7 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1199",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1200",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1203",
+      "score": 25,
+      "comment": "Cubierta por 25 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.001",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.002",
+      "score": 10,
+      "comment": "Cubierta por 10 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1207",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1210",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1212",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1217",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1218",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1222.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1406",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1407",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1409",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1414",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1417",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1417.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1422",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1426",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1480",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1482",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1484",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1484.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1484.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1485",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 47,
+      "comment": "Cubierta por 47 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1489",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 23,
+      "comment": "Cubierta por 23 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1496",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1497",
+      "score": 18,
+      "comment": "Cubierta por 18 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1497.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1497.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1505.003",
+      "score": 44,
+      "comment": "Cubierta por 44 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1521.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1521.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1525",
+      "score": 30,
+      "comment": "Cubierta por 30 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1526",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1528",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1530",
+      "score": 71,
+      "comment": "Cubierta por 71 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1531",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1534",
+      "score": 13,
+      "comment": "Cubierta por 13 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1537",
+      "score": 46,
+      "comment": "Cubierta por 46 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1538",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1539",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1542",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1542.001",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1542.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1542.003",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543.002",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543.003",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547",
+      "score": 28,
+      "comment": "Cubierta por 28 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 13,
+      "comment": "Cubierta por 13 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.006",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.009",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.003",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.005",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1550",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1550.001",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1550.002",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1550.003",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 29,
+      "comment": "Cubierta por 29 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.006",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.007",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1553",
+      "score": 17,
+      "comment": "Cubierta por 17 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1553.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1553.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1553.006",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1554",
+      "score": 22,
+      "comment": "Cubierta por 22 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556",
+      "score": 27,
+      "comment": "Cubierta por 27 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556.006",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556.007",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556.009",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557",
+      "score": 42,
+      "comment": "Cubierta por 42 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557.001",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557.002",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1558.003",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1558.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.001",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.008",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1565",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 55,
+      "comment": "Cubierta por 55 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 13,
+      "comment": "Cubierta por 13 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 14,
+      "comment": "Cubierta por 14 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.004",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567.002",
+      "score": 7,
+      "comment": "Cubierta por 7 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1568",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1571",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 8,
+      "comment": "Cubierta por 8 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573",
+      "score": 29,
+      "comment": "Cubierta por 29 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573.001",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573.002",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1574.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1574.006",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1580",
+      "score": 52,
+      "comment": "Cubierta por 52 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.001",
+      "score": 14,
+      "comment": "Cubierta por 14 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.004",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.006",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1587.001",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1587.003",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.001",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.002",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.006",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.007",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1589",
+      "score": 32,
+      "comment": "Cubierta por 32 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1589.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1589.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1590",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1590.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1590.005",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1591",
+      "score": 33,
+      "comment": "Cubierta por 33 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1592",
+      "score": 32,
+      "comment": "Cubierta por 32 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1593",
+      "score": 28,
+      "comment": "Cubierta por 28 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1593.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1595",
+      "score": 43,
+      "comment": "Cubierta por 43 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1595.002",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1596",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1596.001",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1596.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1596.003",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1598",
+      "score": 16,
+      "comment": "Cubierta por 16 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1598.002",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1598.003",
+      "score": 6,
+      "comment": "Cubierta por 6 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1598.004",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1600",
+      "score": 12,
+      "comment": "Cubierta por 12 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1606.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1606.002",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1608.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1608.005",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1609",
+      "score": 28,
+      "comment": "Cubierta por 28 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1610",
+      "score": 46,
+      "comment": "Cubierta por 46 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1611",
+      "score": 39,
+      "comment": "Cubierta por 39 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1612",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1613",
+      "score": 3,
+      "comment": "Cubierta por 3 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1619",
+      "score": 4,
+      "comment": "Cubierta por 4 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1620",
+      "score": 8,
+      "comment": "Cubierta por 8 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1621",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1626.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1633",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1635",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1648",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1649",
+      "score": 2,
+      "comment": "Cubierta por 2 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1655.001",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1657",
+      "score": 5,
+      "comment": "Cubierta por 5 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1659",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1669",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1685",
+      "score": 1,
+      "comment": "Cubierta por 1 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1685.002",
+      "score": 35,
+      "comment": "Cubierta por 35 skills",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1685.005",
+      "score": 27,
+      "comment": "Cubierta por 27 skills",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#fff5f0",
+      "#fb6a4a",
+      "#a50f15"
+    ],
+    "minValue": 1,
+    "maxValue": 235
+  },
+  "legendItems": [
+    {
+      "label": "1-10 skills",
+      "color": "#fff5f0"
+    },
+    {
+      "label": "11-50 skills",
+      "color": "#fb6a4a"
+    },
+    {
+      "label": "50+ skills",
+      "color": "#a50f15"
+    }
+  ]
+}

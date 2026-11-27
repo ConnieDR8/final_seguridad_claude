@@ -1,0 +1,7 @@
+framework,skills_mapped,total_skills,coverage_pct,unique_ids_count
+MITRE ATT&CK v19.1,806,818,98.5%,292
+NIST CSF 2.0,805,818,98.4%,19
+MITRE D3FEND v1.4,139,818,17.0%,64
+NIST AI RMF 1.0,97,818,11.9%,4
+MITRE F3 v1.1,94,818,11.5%,68
+MITRE ATLAS,93,818,11.4%,22

@@ -1,0 +1,819 @@
+skill_name,subdomain,mitre_attack_count,mitre_attack_ids,nist_csf_count,nist_csf_ids,mitre_atlas_ids,mitre_d3fend_ids,nist_ai_rmf_ids,mitre_f3_ids,total_frameworks_mapped
+abusing-dpapi-for-credential-access,red-teaming,1,T1555.004,1,DE.CM-01,,,,,2
+abusing-shadow-credentials-for-privesc,red-teaming,1,T1098.005,1,PR.AA-05,,,,,2
+achieving-cmmc-level-2-compliance,compliance-governance,5,T1041; T1048; T1078; T1190; T1567,6,GV.OC-03; GV.SC-01; ID.AM-08; ID.RA-05; PR.AA-01; PR.DS-01,,,,,2
+acquiring-disk-image-with-dd-and-dcfldd,digital-forensics,4,T1005; T1006; T1025; T1074.001,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-active-directory-acl-abuse,identity-security,5,T1078.002; T1098; T1098.007; T1222.001; T1484.001,3,PR.AA-01; PR.AA-05; PR.AA-06,,,,,2
+analyzing-android-malware-with-apktool,malware-analysis,5,T1406; T1407; T1521.001; T1626.001; T1655.001,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-api-gateway-access-logs,security-operations,4,T1078.004; T1110.004; T1119; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+analyzing-apt-group-with-mitre-navigator,threat-intelligence,5,T1003.001; T1059.001; T1071.001; T1486; T1547.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+analyzing-azure-activity-logs-for-threats,security-operations,5,T1078.004; T1098.003; T1538; T1556.009; T1580,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+analyzing-bootkit-and-rootkit-samples,malware-analysis,5,T1014; T1542.001; T1542.002; T1542.003; T1547.006,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-browser-forensics-with-hindsight,digital-forensics,4,T1185; T1217; T1539; T1555.003,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-campaign-attribution-evidence,threat-intelligence,4,T1071.001; T1583.001; T1587.001; T1588.002,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+analyzing-certificate-transparency-for-phishing,threat-intelligence,5,T1566.002; T1583.001; T1583.004; T1596.003; T1608.005,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0052,,,F1020.002; T1583.001; T1593; T1598; T1660,4
+analyzing-cloud-storage-access-patterns,cloud-security,5,T1048; T1078.004; T1530; T1567.002; T1619,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0024; AML.T0056,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+analyzing-cobalt-strike-beacon-configuration,malware-analysis,5,T1027; T1071.001; T1090.004; T1105; T1573.001,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-cobaltstrike-malleable-c2-profiles,malware-analysis,5,T1001.003; T1071.001; T1090.004; T1102; T1573.002,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-command-and-control-communication,malware-analysis,5,T1008; T1071.001; T1095; T1571; T1573,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-cyber-kill-chain,threat-intelligence,5,T1071.001; T1190; T1486; T1547.001; T1566.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+analyzing-disk-image-with-autopsy,digital-forensics,4,T1005; T1070.004; T1074.001; T1083,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-dns-logs-for-exfiltration,soc-operations,3,T1048.003; T1071.004; T1567,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,AML.T0024; AML.T0056; AML.T0086,,,,3
+analyzing-docker-container-forensics,digital-forensics,4,T1610; T1611; T1612; T1613,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-email-headers-for-phishing-investigation,digital-forensics,3,T1566.001; T1566.002; T1598.003,3,DE.AE-02; RS.AN-03; RS.MA-01,AML.T0052,,,F1020.002; F1032; T1583.001; T1598; T1660; T1672,4
+analyzing-ethereum-smart-contract-vulnerabilities,blockchain-security,2,T1059; T1190,3,ID.RA-01; PR.DS-01; PR.DS-02,,,,,2
+analyzing-golang-malware-with-ghidra,malware-analysis,4,T1027; T1059; T1140; T1620,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-heap-spray-exploitation,malware-analysis,3,T1059.007; T1106; T1203,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-indicators-of-compromise,threat-intelligence,4,T1041; T1071; T1105; T1567,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0052,,,F1020.002; T1583.001; T1598; T1660,4
+analyzing-ios-app-security-with-objection,mobile-security,4,T1409; T1414; T1417.001; T1635,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,AML.T0054,,GOVERN-6.2; MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+analyzing-kubernetes-audit-logs,container-security,4,T1078; T1552.007; T1610; T1613,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+analyzing-linux-audit-logs-for-intrusion,incident-response,4,T1059.004; T1070; T1543.002; T1548.003,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+analyzing-linux-elf-malware,malware-analysis,4,T1027; T1059.004; T1574.006; T1620,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,F1018; F1047; T1219; T1555,3
+analyzing-linux-kernel-rootkits,digital-forensics,3,T1014; T1547.006; T1564.001,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-linux-system-artifacts,digital-forensics,4,T1053.003; T1059.004; T1070; T1543.002,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-lnk-file-and-jump-list-artifacts,digital-forensics,3,T1059.001; T1204.002; T1547.009,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-macro-malware-in-office-documents,malware-analysis,4,T1027; T1059.005; T1137.001; T1204.002,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,AML.T0067; AML.T0068,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,4
+analyzing-malicious-pdf-with-peepdf,malware-analysis,4,T1027; T1059.007; T1106; T1204.002,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-malicious-url-with-urlscan,phishing-defense,3,T1204.001; T1566.002; T1598.003,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,AML.T0052,,,,3
+analyzing-malware-behavior-with-cuckoo-sandbox,malware-analysis,4,T1027; T1055; T1071; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-malware-family-relationships-with-malpedia,threat-intelligence,3,T1027; T1071; T1587.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+analyzing-malware-persistence-with-autoruns,malware-analysis,5,T1037.001; T1053.005; T1543.003; T1547.001; T1574.001,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+analyzing-malware-sandbox-evasion-techniques,malware-analysis,4,T1027.002; T1480; T1497.001; T1497.003,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,Platform Hardening; Restore Object; Process Analysis; System Call Filtering; Restore Software,,,3
+analyzing-memory-dumps-with-volatility,malware-analysis,4,T1003; T1055; T1059; T1620,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-memory-forensics-with-lime-and-volatility,security-operations,4,T1003.001; T1055; T1564.001; T1620,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+analyzing-mft-for-deleted-file-recovery,digital-forensics,3,T1005; T1070.004; T1070.006,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-network-covert-channels-in-malware,malware-analysis,4,T1001; T1071.001; T1095; T1572,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,,,3
+analyzing-network-flow-data-with-netflow,network-security,4,T1046; T1048; T1071; T1095,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+analyzing-network-packets-with-scapy,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+analyzing-network-traffic-for-incidents,incident-response,4,T1071; T1095; T1572; T1573,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+analyzing-network-traffic-of-malware,malware-analysis,4,T1071.001; T1095; T1571; T1573,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-network-traffic-with-wireshark,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+analyzing-office365-audit-logs-for-compromise,cloud-security,4,T1078.004; T1098.002; T1114.002; T1556.006,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+analyzing-outlook-pst-for-email-forensics,digital-forensics,3,T1070.008; T1114.001; T1564.008,3,DE.AE-02; RS.AN-03; RS.MA-01,,,MANAGE-2.4; MANAGE-3.1; MEASURE-3.1,,3
+analyzing-packed-malware-with-upx-unpacker,malware-analysis,3,T1027.002; T1140; T1620,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-pdf-malware-with-pdfid,malware-analysis,4,T1027; T1059.007; T1204.002; T1566.001,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+analyzing-persistence-mechanisms-in-linux,threat-hunting,5,T1053.003; T1098.004; T1543.002; T1546.004; T1574.006,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Process Termination; Content Format Conversion,,,3
+analyzing-powershell-empire-artifacts,threat-hunting,5,T1003.001; T1027.010; T1059.001; T1071.001; T1558.003,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,GOVERN-1.1; MANAGE-3.1; MEASURE-2.7,,4
+analyzing-powershell-script-block-logging,security-operations,4,T1027.010; T1059.001; T1105; T1140,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+analyzing-prefetch-files-for-execution-history,digital-forensics,4,T1003.001; T1021.002; T1059.001; T1567.002,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-ransomware-encryption-mechanisms,malware-analysis,4,T1027; T1486; T1573.001; T1573.002,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,F1018; F1047; T1219,3
+analyzing-ransomware-leak-site-intelligence,threat-intelligence,4,T1486; T1567.002; T1591; T1657,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,F1018; F1025.003; F1029; T1593,3
+analyzing-ransomware-network-indicators,threat-hunting,5,T1048; T1071.001; T1486; T1567.002; T1573,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,,F1018; F1047; T1219,4
+analyzing-ransomware-payment-wallets,ransomware-defense,2,T1486; T1657,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1017; F1017.001; F1018; F1045; F1047,3
+analyzing-sbom-for-supply-chain-vulnerabilities,supply-chain-security,4,T1190; T1195.001; T1195.002; T1554,4,GV.SC-01; GV.SC-03; GV.SC-06; GV.SC-07,AML.T0010,,GOVERN-1.1; GOVERN-4.2; GOVERN-5.2; MANAGE-2.2; MAP-1.6,,4
+analyzing-security-logs-with-splunk,incident-response,5,T1003.001; T1021.001; T1059.001; T1110; T1550.002,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,AML.T0066; AML.T0070; AML.T0082,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,MANAGE-2.4; MANAGE-3.1; MAP-5.1; MEASURE-2.7; MEASURE-3.1,,5
+analyzing-slack-space-and-file-system-artifacts,digital-forensics,5,T1005; T1006; T1070.004; T1070.006; T1564.004,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-supply-chain-malware-artifacts,malware-analysis,5,T1027; T1195.001; T1195.002; T1553.002; T1554,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,AML.T0010,Platform Hardening; Hardware Component Inventory; Restore Object; Electromagnetic Radiation Hardening; RF Shielding,GOVERN-5.2; MANAGE-2.2; MAP-1.6,,5
+analyzing-threat-actor-ttps-with-mitre-attack,threat-intelligence,5,T1053.005; T1059.001; T1071.001; T1547.001; T1566.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+analyzing-threat-actor-ttps-with-mitre-navigator,threat-intelligence,5,T1053.005; T1059.001; T1071.001; T1547.001; T1566.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0066; AML.T0070; AML.T0082,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+analyzing-threat-intelligence-feeds,threat-intelligence,5,T1071.001; T1102; T1566; T1568; T1583.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+analyzing-threat-landscape-with-misp,threat-intelligence,5,T1071.001; T1102; T1566; T1568; T1583.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+analyzing-tls-certificate-transparency-logs,security-operations,4,T1566.002; T1583.001; T1583.006; T1598.003,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,AML.T0052; AML.T0073,,,F1020.002; T1583.001; T1593; T1598; T1660,4
+analyzing-typosquatting-domains-with-dnstwist,threat-intelligence,4,T1566.002; T1583.001; T1583.006; T1598.003,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0052; AML.T0073,,,F1020.002; T1583.001; T1593; T1598; T1660,4
+analyzing-uefi-bootkit-persistence,firmware-security,5,T1014; T1542; T1542.001; T1542.003; T1553.006,3,ID.RA-01; PR.PS-01; PR.PS-02,,Platform Hardening; Restore Object; Platform Monitoring; Firmware Verification; Firmware Embedded Monitoring Code,,,3
+analyzing-usb-device-connection-history,digital-forensics,5,T1005; T1025; T1052.001; T1074.001; T1091,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-web-server-logs-for-intrusion,security-operations,5,T1059.007; T1110; T1190; T1505.003; T1595.002,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+analyzing-windows-amcache-artifacts,digital-forensics,5,T1005; T1014; T1036.005; T1070.004; T1070.006,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-windows-event-logs-in-splunk,soc-operations,6,T1003.006; T1021.002; T1053.005; T1110; T1547.001; T1558.003,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,,,3
+analyzing-windows-lnk-files-for-artifacts,digital-forensics,5,T1005; T1025; T1074.001; T1204.002; T1547.001,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-windows-prefetch-with-python,digital-forensics,5,T1003.001; T1036.005; T1057; T1070; T1070.004,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-windows-registry-for-artifacts,digital-forensics,5,T1003.002; T1012; T1025; T1112; T1547.001,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+analyzing-windows-shellbag-artifacts,digital-forensics,5,T1025; T1070.004; T1074.001; T1083; T1135,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+assessing-vector-and-embedding-weaknesses,ai-security,0,,0,,AML.T0024,,MEASURE-2.7,,2
+attacking-entra-id-with-roadtools,identity-access-management,1,T1087.004,1,ID.AM-03,,,,,2
+attacking-oauth-with-device-code-phishing,identity-access-management,1,T1528,1,PR.AA-03,,,,,2
+auditing-aws-s3-bucket-permissions,cloud-security,5,T1078.004; T1530; T1537; T1567.002; T1619,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+auditing-azure-active-directory-configuration,cloud-security,5,T1069.003; T1078.004; T1098.003; T1526; T1556.006,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+auditing-cloud-with-cis-benchmarks,cloud-security,5,T1078.004; T1098.003; T1530; T1580; T1685.002,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,GOVERN-1.1; GOVERN-4.2; MAP-2.3,,3
+auditing-entra-id-with-aadinternals,identity-access-management,1,T1606.002,1,ID.AM-03,,,,,2
+auditing-foundry-smart-contract-security,blockchain-security,2,T1059; T1190,0,,,,,,1
+auditing-gcp-iam-permissions,cloud-security,5,T1078.004; T1098.003; T1528; T1548.005; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+auditing-kubernetes-cluster-rbac,cloud-security,5,T1078.004; T1098.006; T1552.007; T1611; T1613,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1005; F1005.002; F1033; T1531,3
+auditing-kubernetes-rbac-privilege-escalation,container-security,1,T1078,1,PR.AA-05,,,,,2
+auditing-mcp-servers-for-tool-poisoning,ai-security,0,,0,,AML.T0010,,MANAGE-2.2,,2
+auditing-terraform-infrastructure-for-security,cloud-security,5,T1078.004; T1190; T1530; T1552.001; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+auditing-tls-certificate-transparency-logs,threat-intelligence,5,T1566.002; T1583.001; T1587.003; T1593; T1596.003,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+auditing-uefi-firmware-with-chipsec,hardware-firmware-security,1,T1542.001,1,ID.AM-02,,,,,2
+automating-ioc-enrichment,threat-intelligence,5,T1071.001; T1583.001; T1588.001; T1590.005; T1596,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+benchmarking-kubernetes-with-kube-bench,container-security,1,T1610,1,PR.PS-01,,,,,2
+building-adversary-infrastructure-tracking-system,threat-intelligence,5,T1071.001; T1583.001; T1583.004; T1590.002; T1596.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+building-attack-pattern-library-from-cti-reports,threat-intelligence,5,T1003.001; T1059.001; T1550.002; T1558.003; T1566.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+building-automated-malware-submission-pipeline,soc-operations,5,T1027; T1055; T1204.002; T1497; T1566.001,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+building-c2-infrastructure-with-sliver-framework,red-teaming,6,T1071.001; T1071.004; T1090.002; T1105; T1572; T1573.002,3,DE.AE-07; GV.OV-02; ID.RA-01,,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,,,3
+building-c2-redirector-infrastructure,red-teaming,1,T1090.002,1,DE.CM-01,,,,,2
+building-cloud-siem-with-sentinel,cloud-security,5,T1021.007; T1078.004; T1485; T1530; T1548.005,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+building-detection-rule-with-splunk-spl,soc-operations,6,T1003.001; T1021.002; T1048; T1053.005; T1059.001; T1110.003,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+building-detection-rules-with-sigma,soc-operations,5,T1003.001; T1053.005; T1055; T1059.001; T1547.001,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,Execution Isolation; Process Termination; Hardware-based Process Isolation; Web Session Access Mediation; Process Suspension,,,3
+building-devsecops-pipeline-with-gitlab-ci,devsecops,5,T1190; T1195.001; T1195.002; T1552.001; T1610,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+building-identity-federation-with-saml-azure-ad,identity-access-management,5,T1078.004; T1110.003; T1484.002; T1556.007; T1606.002,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1004; F1006; F1006.002; T1110.003; T1550,3
+building-identity-governance-lifecycle-process,identity-access-management,5,T1078; T1087; T1098; T1136; T1531,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,GOVERN-1.1; GOVERN-1.7; MAP-1.1,F1005; F1005.002; F1006; F1033; F1042,4
+building-incident-response-dashboard,soc-operations,5,T1021.002; T1041; T1071.001; T1486; T1566,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+building-incident-response-playbook,incident-response,5,T1041; T1078; T1190; T1486; T1566,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+building-incident-timeline-with-timesketch,incident-response,5,T1021.002; T1053.005; T1059.001; T1070.006; T1547.001,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+building-ioc-defanging-and-sharing-pipeline,threat-intelligence,4,T1071.001; T1105; T1566.002; T1583.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+building-ioc-enrichment-pipeline-with-opencti,threat-intelligence,5,T1071.001; T1105; T1583.001; T1588.001; T1590.005,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+building-malware-incident-communication-template,incident-response,5,T1041; T1486; T1490; T1566; T1657,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+building-patch-tuesday-response-process,vulnerability-management,5,T1068; T1190; T1203; T1210; T1588.006,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+building-phishing-reporting-button-workflow,phishing-defense,5,T1204.001; T1534; T1566.001; T1566.002; T1598.003,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1020.002; T1598; T1660; T1672,3
+building-ransomware-playbook-with-cisa-framework,ransomware-defense,5,T1021.002; T1078; T1486; T1489; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1018; F1047; T1110; T1660,3
+building-red-team-c2-infrastructure-with-havoc,red-teaming,6,T1055; T1071.001; T1090.002; T1105; T1573.002; T1583.001,3,DE.AE-07; GV.OV-02; ID.RA-01,,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,GOVERN-1.1; MANAGE-3.1; MEASURE-2.7,,4
+building-role-mining-for-rbac-optimization,identity-access-management,3,T1069; T1078; T1098,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+building-soc-escalation-matrix,soc-operations,3,T1041; T1071; T1078,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+building-soc-metrics-and-kpi-tracking,soc-operations,2,T1071; T1078,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+building-soc-playbook-for-ransomware,soc-operations,5,T1059.001; T1486; T1489; T1490; T1566,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,Platform Hardening; Restore Object; Restore Configuration; Restore Software; Software Update,,F1018; F1047; T1110; T1660,4
+building-super-timelines-with-plaso,digital-forensics,1,T1070,1,RS.AN-03,,,,,2
+building-threat-actor-profile-from-osint,threat-intelligence,4,T1589; T1590; T1591; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+building-threat-feed-aggregation-with-misp,threat-intelligence,3,T1071; T1105; T1588.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+building-threat-hunt-hypothesis-framework,threat-hunting,4,T1055; T1059.001; T1071; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,,,,2
+building-threat-intelligence-enrichment-in-splunk,soc-operations,3,T1041; T1071; T1105,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+building-threat-intelligence-feed-integration,soc-operations,3,T1071; T1105; T1588.001,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+building-threat-intelligence-platform,threat-intelligence,3,T1071; T1588.001; T1591,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+building-vulnerability-aging-and-sla-tracking,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+building-vulnerability-dashboard-with-defectdojo,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+building-vulnerability-exception-tracking-system,vulnerability-management,2,T1068; T1190,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+building-vulnerability-scanning-workflow,soc-operations,3,T1046; T1190; T1595.002,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+bypassing-authentication-with-forced-browsing,web-application-security,3,T1083; T1087; T1190,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+coercing-authentication-with-coercer-petitpotam,red-teaming,1,T1187,1,DE.CM-01,,,,,2
+collecting-indicators-of-compromise,incident-response,6,T1041; T1053.005; T1059.001; T1071.001; T1071.004; T1547.001,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+collecting-open-source-intelligence,threat-intelligence,5,T1589.002; T1590; T1593.001; T1596.001; T1596.002,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+collecting-threat-intelligence-with-misp,threat-intelligence,5,T1071.001; T1566.001; T1583.001; T1587.001; T1588.001,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+collecting-volatile-evidence-from-compromised-host,incident-response,5,T1003.001; T1049; T1057; T1059.001; T1543.003,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+conducting-api-security-testing,penetration-testing,5,T1071.001; T1078; T1190; T1213; T1552.001,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+conducting-cloud-incident-response,incident-response,4,T1078; T1525; T1537; T1580,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+conducting-cloud-penetration-testing,cloud-security,4,T1078.004; T1530; T1538; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,Token Binding; Restore Access; Application Protocol Command Analysis; Reissue Credential; Network Isolation,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+conducting-cyber-risk-assessment-with-nist-800-30,compliance-governance,5,T1021; T1078; T1190; T1486; T1566,5,GV.RM-01; ID.RA-01; ID.RA-03; ID.RA-04; ID.RA-05,,,,,2
+conducting-domain-persistence-with-dcsync,red-teaming,3,T1003.006; T1098; T1207,3,DE.AE-07; GV.OV-02; ID.RA-01,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Platform Monitoring,,,3
+conducting-external-reconnaissance-with-osint,penetration-testing,4,T1589; T1590; T1592; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+conducting-full-scope-red-team-engagement,red-teaming,4,T1059.001; T1071.001; T1078; T1566.001,3,DE.AE-07; GV.OV-02; ID.RA-01,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+conducting-gdpr-compliance-assessment,compliance-governance,2,T1530; T1567,6,GV.OC-02; GV.PO-01; GV.RM-04; ID.AM-05; PR.DS-01; PR.DS-02,,,,,2
+conducting-internal-network-penetration-test,penetration-testing,4,T1018; T1021; T1046; T1210,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+conducting-internal-reconnaissance-with-bloodhound-ce,red-teaming,4,T1018; T1069.002; T1087.002; T1482,3,DE.AE-07; GV.OV-02; ID.RA-01,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,,,3
+conducting-malware-incident-response,incident-response,5,T1027; T1055; T1059; T1204; T1486,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+conducting-man-in-the-middle-attack-simulation,network-security,3,T1040; T1557.001; T1557.002,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+conducting-memory-forensics-with-volatility,incident-response,5,T1003.001; T1014; T1055; T1059.001; T1620,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+conducting-mobile-app-penetration-test,penetration-testing,6,T1409; T1417; T1422; T1426; T1521.003; T1633,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+conducting-network-penetration-test,penetration-testing,6,T1021; T1046; T1078; T1190; T1210; T1595.002,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+conducting-pass-the-ticket-attack,red-teaming,3,T1078; T1550.003; T1558.003,3,DE.AE-07; GV.OV-02; ID.RA-01,,Token Binding; Execution Isolation; Restore Access; Application Protocol Command Analysis; Process Termination,,,3
+conducting-phishing-incident-response,incident-response,6,T1056.003; T1114; T1204.001; T1204.002; T1566.001; T1566.002,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,F1004; F1006.002; F1020.002; T1557; T1598; T1660,3
+conducting-post-incident-lessons-learned,incident-response,4,T1059; T1078; T1486; T1566,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+conducting-social-engineering-penetration-test,penetration-testing,5,T1204.001; T1566; T1566.004; T1589; T1598,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,AML.T0052; AML.T0088,,GOVERN-6.2; MAP-5.2,F1020.002; F1029; F1032; T1557; T1598; T1660,5
+conducting-social-engineering-pretext-call,red-teaming,5,T1566.004; T1589; T1591; T1598; T1598.004,3,DE.AE-07; GV.OV-02; ID.RA-01,AML.T0052; AML.T0088,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,GOVERN-6.2; MAP-5.2,F1029; F1032; F1034; F1040; F1040.002; T1598,6
+conducting-spearphishing-simulation-campaign,red-teaming,6,T1204.001; T1204.002; T1566.001; T1566.002; T1598.002; T1598.003,3,DE.AE-07; GV.OV-02; ID.RA-01,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,F1006.002; F1020.002; T1583.001; T1585; T1598; T1660,4
+conducting-wireless-network-penetration-test,penetration-testing,5,T1040; T1110.002; T1557; T1557.004; T1669,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+configuring-active-directory-tiered-model,identity-access-management,5,T1003.001; T1021; T1078.002; T1550.002; T1550.003,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+configuring-aws-verified-access-for-ztna,zero-trust-architecture,3,T1021.007; T1078.004; T1133,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+configuring-certificate-authority-with-openssl,cryptography,4,T1553.004; T1557; T1587.003; T1649,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+configuring-host-based-intrusion-detection,endpoint-security,5,T1055; T1059; T1070; T1543; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+configuring-hsm-for-key-storage,cryptography,3,T1078; T1552.004; T1555,3,PR.DS-01; PR.DS-02; PR.DS-10,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+configuring-identity-aware-proxy-with-google-iap,zero-trust-architecture,3,T1021.007; T1078.004; T1133,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,F1004; F1006; T1539; T1550.001,3
+configuring-ldap-security-hardening,identity-access-management,5,T1040; T1078.002; T1087.002; T1110.003; T1557.001,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1006; T1110; T1110.003; T1557,3
+configuring-microsegmentation-for-zero-trust,zero-trust-architecture,5,T1018; T1021; T1046; T1210; T1570,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+configuring-multi-factor-authentication-with-duo,identity-access-management,5,T1078; T1110.003; T1110.004; T1556.006; T1621,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+configuring-network-segmentation-with-vlans,network-security,5,T1018; T1021; T1040; T1046; T1557.002,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+configuring-oauth2-authorization-flow,identity-access-management,5,T1212; T1528; T1539; T1550.001; T1606.001,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1004; F1006; T1539; T1550.001,3
+configuring-pfsense-firewall-rules,network-security,5,T1041; T1071.001; T1095; T1571; T1572,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+configuring-snort-ids-for-intrusion-detection,network-security,5,T1046; T1048; T1071.001; T1210; T1572,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+configuring-suricata-for-network-monitoring,network-security,5,T1046; T1048; T1071.001; T1572; T1573.001,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+configuring-tls-1-3-for-secure-communications,cryptography,5,T1040; T1539; T1556.004; T1557; T1573.002,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+configuring-windows-defender-advanced-settings,endpoint-security,5,T1055; T1059.001; T1204.002; T1547.001; T1685,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+configuring-windows-event-logging-for-detection,endpoint-security,5,T1047; T1053.005; T1059.001; T1543.003; T1685.005,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+configuring-zscaler-private-access-for-ztna,zero-trust-architecture,5,T1021; T1078; T1133; T1190; T1219,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+containing-active-breach,incident-response,5,T1021.002; T1071.001; T1078; T1486; T1570,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+continuous-llm-red-teaming-with-promptfoo,ai-security,0,,0,,AML.T0051,,MANAGE-4.1,,2
+correlating-security-events-in-qradar,soc-operations,5,T1021; T1041; T1071.001; T1078; T1110.003,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+correlating-threat-campaigns,threat-intelligence,5,T1071.001; T1566; T1583.001; T1587.001; T1588.002,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+defending-llms-with-guardrails,ai-security,0,,0,,AML.T0054,,MANAGE-2.1,,2
+deobfuscating-javascript-malware,malware-analysis,5,T1027; T1027.006; T1027.010; T1059.007; T1140,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+deobfuscating-powershell-obfuscated-malware,malware-analysis,5,T1027; T1027.010; T1059.001; T1140; T1620,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+deploying-active-directory-honeytokens,deception-technology,5,T1003.006; T1110.003; T1552.006; T1558.003; T1558.004,3,DE.AE-06; DE.CM-01; PR.IR-01,,,,,2
+deploying-cloud-deception-with-decoy-resources,deception-technology,5,T1078; T1530; T1552; T1580; T1619,5,DE.AE-02; DE.CM-01; DE.CM-06; ID.RA-01; RS.MA-01,,,,,2
+deploying-cloudflare-access-for-zero-trust,zero-trust-architecture,4,T1021; T1078; T1133; T1190,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,AML.T0051; AML.T0054; AML.T0056,,GOVERN-6.1; MAP-5.1; MEASURE-2.5; MEASURE-2.7,,4
+deploying-decoy-files-for-ransomware-detection,ransomware-defense,4,T1083; T1485; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1017.001; F1018; T1070; T1219,3
+deploying-edr-agent-with-crowdstrike,endpoint-security,5,T1003.001; T1055; T1059.001; T1071.001; T1486,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,AML.T0066; AML.T0070; AML.T0082,,GOVERN-1.1; MANAGE-2.4; MANAGE-3.1; MAP-5.1; MEASURE-2.7,,4
+deploying-honeytokens-and-canarytokens,deception-technology,1,T1556,1,DE.CM-01,,,,,2
+deploying-osquery-for-endpoint-monitoring,endpoint-security,5,T1053.005; T1057; T1071.001; T1543.003; T1547.001,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+deploying-palo-alto-prisma-access-zero-trust,zero-trust-architecture,4,T1071.001; T1078; T1133; T1572,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,GOVERN-1.1; MANAGE-3.1; MEASURE-2.7,,3
+deploying-ransomware-canary-files,ransomware-defense,4,T1083; T1485; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1017; F1018; F1025.003,3
+deploying-software-defined-perimeter,zero-trust-architecture,5,T1021; T1046; T1078; T1133; T1190,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+deploying-tailscale-for-zero-trust-vpn,zero-trust-architecture,4,T1021; T1078; T1133; T1572,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+designing-adversary-engagement-with-mitre-engage,deception-technology,5,T1021; T1046; T1078; T1083; T1552,5,DE.AE-02; DE.CM-01; GV.RM-01; ID.IM-02; ID.RA-01,,,,,2
+detecting-ai-model-prompt-injection-attacks,ai-security,5,T1204; T1565; T1566; T1588.007; T1659,4,DE.AE-02; GV.OC-03; ID.RA-01; PR.PS-01,AML.T0051; AML.T0054; AML.T0056; AML.T0067; AML.T0068,Content Validation; Content Filtering; Application Hardening; Inbound Traffic Filtering; User Behavior Analysis,GOVERN-1.1; GOVERN-6.1; MANAGE-2.4; MEASURE-2.5; MEASURE-2.7,,5
+detecting-anomalies-in-industrial-control-systems,ot-ics-security,5,T0801; T0814; T0831; T0832; T0836,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,AML.T0018; AML.T0043,,MAP-5.1; MEASURE-2.5; MEASURE-2.7,,4
+detecting-anomalous-authentication-patterns,identity-access-management,5,T1021; T1078; T1110; T1110.003; T1110.004,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,AML.T0018; AML.T0043,,MAP-5.1; MEASURE-2.5; MEASURE-2.7,F1006; F1006.002; T1110.003; T1110.004; T1539,5
+detecting-api-enumeration-attacks,api-security,5,T1046; T1087; T1190; T1595; T1595.002,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+detecting-arp-poisoning-in-network-traffic,network-security,4,T1040; T1200; T1557; T1557.002,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-attacks-on-historian-servers,ot-ics-security,5,T0811; T0846; T0859; T0882; T0888,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+detecting-attacks-on-scada-systems,ot-ics-security,5,T0814; T0831; T0832; T0836; T0846,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+detecting-aws-cloudtrail-anomalies,cloud-security,5,T1078.004; T1098.001; T1526; T1538; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1005; F1005.001; F1005.002; F1006.001; T1586.003,3
+detecting-aws-credential-exposure-with-trufflehog,cloud-security,4,T1078.004; T1552; T1552.001; T1589.001,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1006; F1006.001; F1006.002; T1550.001; T1593,3
+detecting-aws-guardduty-findings-automation,cloud-security,5,T1078.004; T1110; T1496; T1530; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-aws-iam-privilege-escalation,cloud-security,5,T1078.004; T1098.001; T1098.003; T1484; T1548.005,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-azure-lateral-movement,cloud-security,5,T1021.007; T1078.004; T1098.003; T1528; T1550.001,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-azure-service-principal-abuse,cloud-security,5,T1078.004; T1098.001; T1098.003; T1528; T1550.001,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,Token Binding; Restore Access; Application Protocol Command Analysis; Reissue Credential; Network Isolation,,,3
+detecting-azure-storage-account-misconfigurations,cloud-security,4,T1078.004; T1530; T1580; T1619,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+detecting-beaconing-patterns-with-zeek,security-operations,5,T1008; T1071.001; T1071.004; T1095; T1573,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+detecting-bluetooth-low-energy-attacks,wireless-security,4,T1011.001; T1040; T1200; T1557,3,DE.CM-01; ID.AM-03; PR.IR-01,,,,,2
+detecting-broken-object-property-level-authorization,api-security,3,T1190; T1212; T1213,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+detecting-business-email-compromise,phishing-defense,5,T1078.004; T1114.002; T1534; T1566.002; T1657,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,AML.T0052; AML.T0088,Restore Object; Restore Configuration; Application Configuration Hardening; Application Hardening; Disable Remote Access,GOVERN-6.2; MAP-5.2,F1005.006; F1022; F1025.003; F1032; F1036; T1672,6
+detecting-business-email-compromise-with-ai,phishing-defense,5,T1078.004; T1114.002; T1534; T1566.002; T1657,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,AML.T0052; AML.T0073; AML.T0088,Sender MTA Reputation Analysis; Email Filtering; Sender Reputation Analysis; Homoglyph Detection; Message Analysis,GOVERN-6.1; GOVERN-6.2; MAP-5.2; MEASURE-2.5; MEASURE-2.7,F1005.006; F1022; F1025.003; F1032; T1660; T1672,6
+detecting-cloud-threats-with-guardduty,cloud-security,5,T1071; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-command-and-control-over-dns,network-security,5,T1040; T1046; T1071; T1095; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-compromised-cloud-credentials,cloud-security,5,T1003; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1005; F1006.001; F1006.002; T1110.004; T1586.003,3
+detecting-container-drift-at-runtime,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+detecting-container-escape-attempts,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,Platform Monitoring; Process Code Segment Verification; Stack Frame Canary Validation; Segment Address Offset Randomization; Process Analysis,,,3
+detecting-container-escape-with-falco-rules,container-security,5,T1068; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,Token Binding; Execution Isolation; File Metadata Consistency Validation; Restore Access; Application Protocol Command Analysis,,,3
+detecting-container-runtime-threats-with-falco,container-security,1,T1611,1,DE.CM-01,,,,,2
+detecting-credential-dumping-techniques,threat-detection,5,T1003; T1059; T1078; T1110; T1190,4,DE.AE-02; DE.AE-06; DE.CM-01; ID.RA-05,,Token Binding; Execution Isolation; File Metadata Consistency Validation; Restore Access; Application Protocol Command Analysis,,F1006.002; T1110.002; T1539; T1555; T1555.003,4
+detecting-cryptomining-in-cloud,cloud-security,5,T1071; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1006.001; F1018; T1583.003; T1586.003,3
+detecting-data-and-model-poisoning,ai-security,0,,0,,AML.T0018; AML.T0020,,MEASURE-2.7,,2
+detecting-dcsync-attack-in-active-directory,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Platform Monitoring,,,3
+detecting-deepfake-audio-in-vishing-attacks,social-engineering-defense,5,T1059; T1078; T1190; T1566; T1598,3,DE.CM-09; PR.AT-01; RS.CO-02,AML.T0018; AML.T0043; AML.T0052; AML.T0088,Sender Reputation Analysis; Content Validation; Message Analysis; User Behavior Analysis; Identifier Analysis,GOVERN-6.2; MAP-5.1; MAP-5.2; MEASURE-2.5; MEASURE-2.7,F1025.003; F1031; F1032; F1034; F1040,6
+detecting-dependency-confusion,supply-chain-security,1,T1195.001,1,ID.RA-09,,,,,2
+detecting-dll-sideloading-attacks,threat-hunting,5,T1027; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Content Format Conversion; File Content Analysis; Platform Hardening; File Format Verification,,,3
+detecting-dnp3-protocol-anomalies,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,AML.T0018; AML.T0043,,MAP-5.1; MEASURE-2.5; MEASURE-2.7,,4
+detecting-dns-exfiltration-with-dns-query-analysis,network-security,5,T1040; T1046; T1048; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-email-account-compromise,incident-response,5,T1070; T1078; T1486; T1490; T1566,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+detecting-email-forwarding-rules-attack,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Restore Object; Restore Configuration; Application Configuration Hardening; Application Hardening; Disable Remote Access,,,3
+detecting-entra-offensive-tools-in-graph-logs,soc-operations,1,T1078.004,1,DE.CM-09,,,,,2
+detecting-evasion-techniques-in-endpoint-logs,endpoint-security,5,T1027; T1036; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,File Metadata Consistency Validation; Content Format Conversion; File Content Analysis; Platform Hardening; File Format Verification,,,3
+detecting-exfiltration-over-dns-with-zeek,network-security,5,T1040; T1046; T1048; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-fileless-attacks-on-endpoints,endpoint-security,5,T1036; T1053; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+detecting-fileless-malware-techniques,malware-analysis,9,T1027; T1055; T1059; T1112; T1140; T1218; T1497; T1546; T1547,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+detecting-golden-ticket-attacks-in-kerberos-logs,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,,,,2
+detecting-golden-ticket-forgery,threat-detection,5,T1003; T1059; T1078; T1110; T1190,4,DE.AE-02; DE.AE-06; DE.CM-01; ID.RA-05,,Token Binding; Restore Access; Reissue Credential; Decoy User Credential; Authentication Cache Invalidation,,,3
+detecting-indirect-prompt-injection,ai-security,0,,0,,AML.T0051.001,,MEASURE-2.7,,2
+detecting-insider-data-exfiltration-via-dlp,security-operations,5,T1041; T1048; T1059; T1078; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+detecting-insider-threat-behaviors,threat-hunting,4,T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,,,3
+detecting-insider-threat-with-ueba,threat-detection,5,T1041; T1048; T1059; T1078; T1190,4,DE.AE-02; DE.AE-06; DE.CM-01; ID.RA-05,,,,,2
+detecting-kerberoasting-attacks,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+detecting-lateral-movement-in-network,network-security,5,T1021; T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+detecting-lateral-movement-with-splunk,threat-hunting,5,T1021; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+detecting-lateral-movement-with-zeek,network-security,5,T1021; T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-living-off-the-land-attacks,threat-detection,3,T1059; T1078; T1190,4,DE.AE-02; DE.AE-06; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+detecting-living-off-the-land-with-lolbas,threat-detection,3,T1059; T1078; T1190,4,DE.AE-02; DE.AE-06; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Application Protocol Command Analysis; Content Format Conversion,,,3
+detecting-malicious-npm-packages,supply-chain-security,1,T1195.002,1,DE.CM-09,,,,,2
+detecting-malicious-scheduled-tasks-with-sysmon,threat-hunting,5,T1021; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Execution Isolation; Process Termination; Hardware-based Process Isolation; Platform Monitoring; Process Suspension,,,3
+detecting-mimikatz-execution-patterns,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Execution Isolation; Process Termination; Hardware-based Process Isolation; Web Session Access Mediation; Process Suspension,,,3
+detecting-misconfigured-azure-storage,cloud-security,5,T1078.004; T1530; T1537; T1580; T1610,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+detecting-mobile-malware-behavior,mobile-security,5,T1003; T1036; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,F1002.001; F1003; T1113; T1219; T1453,3
+detecting-modbus-command-injection-attacks,ot-ics-security,5,T0816; T1055; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+detecting-modbus-protocol-anomalies,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+detecting-model-extraction-attacks,ai-security,0,,0,,AML.T0024,,MEASURE-2.6,,2
+detecting-network-anomalies-with-zeek,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-network-scanning-with-ids-signatures,network-security,5,T1040; T1046; T1071; T1557; T1595,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-ntlm-relay-with-event-correlation,threat-hunting,5,T1046; T1057; T1069; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,AML.T0020; AML.T0051; AML.T0054; AML.T0056,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,GOVERN-6.1; MAP-5.1; MEASURE-2.5; MEASURE-2.7,,5
+detecting-oauth-token-theft,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1004; F1006; T1185; T1539; T1550.001; T1557,3
+detecting-pass-the-hash-attacks,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Token Binding; Execution Isolation; Restore Access; Application Protocol Command Analysis; Process Termination,,,3
+detecting-pass-the-ticket-attacks,threat-detection,5,T1003; T1059; T1078; T1110; T1190,4,DE.AE-02; DE.AE-06; DE.CM-01; ID.RA-05,,Token Binding; Execution Isolation; Restore Access; Application Protocol Command Analysis; Process Termination,,,3
+detecting-port-scanning-with-fail2ban,network-security,5,T1040; T1046; T1071; T1557; T1595,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+detecting-privilege-escalation-attempts,threat-hunting,5,T1046; T1057; T1068; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Token Binding; Executable Denylisting; Execution Isolation; Restore Access; Reissue Credential,,,3
+detecting-privilege-escalation-in-kubernetes-pods,container-security,5,T1068; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Restore Access; Password Authentication,,,3
+detecting-process-hollowing-technique,threat-hunting,5,T1046; T1055; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Platform Monitoring; Process Code Segment Verification; Segment Address Offset Randomization; Process Analysis; Application Hardening,,,3
+detecting-process-injection-techniques,malware-analysis,5,T1027; T1055; T1070; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+detecting-qr-code-phishing-with-email-security,phishing-defense,5,T1027; T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,AML.T0024; AML.T0035; AML.T0052,,MAP-5.1; MEASURE-2.8,F1006.002; F1020.002; T1583.001; T1598; T1660,5
+detecting-ransomware-encryption-behavior,ransomware-defense,5,T1059; T1078; T1190; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1017.001; F1018; T1070; T1219,3
+detecting-ransomware-precursors-in-network,ransomware-defense,5,T1003; T1059; T1078; T1110; T1190,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1018; T1110; T1219; T1650,3
+detecting-rdp-brute-force-attacks,threat-detection,4,T1021.001; T1078; T1110.001; T1110.003,4,DE.AE-02; DE.AE-06; DE.CM-01; ID.RA-05,,,,,2
+detecting-rootkit-activity,malware-analysis,4,T1014; T1547.006; T1564.001; T1574.006,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+detecting-s3-data-exfiltration-attempts,cloud-security,4,T1119; T1530; T1537; T1567.002,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-secure-boot-bypass,hardware-firmware-security,1,T1542.003,1,DE.CM-01,,,,,2
+detecting-serverless-function-injection,cloud-security,5,T1059; T1068; T1078.004; T1190; T1648,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-service-account-abuse,threat-hunting,4,T1021.001; T1078.002; T1098.001; T1550.002,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,,,3
+detecting-shadow-api-endpoints,api-security,4,T1133; T1190; T1213; T1526,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+detecting-shadow-it-cloud-usage,cloud-security,4,T1078.004; T1213; T1526; T1567.002,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-spearphishing-with-email-gateway,phishing-defense,4,T1204.001; T1204.002; T1566.001; T1566.002,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1020.002; F1031; F1032; T1598; T1660; T1672,3
+detecting-sql-injection-via-waf-logs,security-operations,3,T1059.007; T1190; T1505.003,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+detecting-stuxnet-style-attacks,ot-ics-security,4,T0807; T0809; T0831; T0853,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+detecting-supply-chain-attacks-in-ci-cd,security-operations,4,T1195.001; T1195.002; T1199; T1554,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,AML.T0010,,GOVERN-5.2; MANAGE-2.2; MAP-1.6,,4
+detecting-suspicious-oauth-application-consent,cloud-security,4,T1098.001; T1528; T1550.001; T1566.002,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+detecting-suspicious-powershell-execution,threat-hunting,4,T1027.010; T1059.001; T1105; T1620,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+detecting-t1003-credential-dumping-with-edr,threat-hunting,4,T1003.001; T1003.002; T1003.003; T1003.006,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Token Binding; Execution Isolation; File Metadata Consistency Validation; Restore Access; Application Protocol Command Analysis,,F1006; F1006.002; T1539; T1555; T1555.003,4
+detecting-t1055-process-injection-with-sysmon,threat-hunting,4,T1055.001; T1055.002; T1055.003; T1055.012,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+detecting-t1548-abuse-elevation-control-mechanism,threat-hunting,4,T1548.001; T1548.002; T1548.003; T1548.004,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Restore Access; Password Authentication,,,3
+detecting-typosquatting-packages,supply-chain-security,1,T1195.002,1,ID.RA-09,,,,,2
+detecting-typosquatting-packages-in-npm-pypi,supply-chain-security,4,T1195.001; T1195.002; T1554; T1608.001,4,GV.SC-01; GV.SC-03; GV.SC-06; GV.SC-07,,,,,2
+detecting-wmi-persistence,threat-hunting,3,T1047; T1059.001; T1546.003,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Platform Monitoring,,,3
+emulating-cloud-attacks-with-stratus-red-team,cloud-security,1,T1078,1,DE.CM-01,,,,,2
+enumerating-cloud-with-cloudfox,cloud-security,1,T1526,1,ID.AM-03,,,,,2
+eradicating-malware-from-infected-systems,incident-response,5,T1070; T1078; T1486; T1490; T1547,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+escaping-containers-to-host,container-security,1,T1611,1,PR.PS-01,,,,,2
+evaluating-threat-intelligence-platforms,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+executing-active-directory-attack-simulation,penetration-testing,5,T1003; T1059; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+executing-nist-rmf-authorization-to-operate,compliance-governance,5,T1068; T1078; T1190; T1210; T1486,5,GV.OC-03; GV.RM-01; ID.AM-08; ID.RA-05; PR.IR-01,,,,,2
+executing-phishing-simulation-campaign,penetration-testing,5,T1003; T1059; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,F1004; F1020.002; T1557; T1583.001; T1598; T1660,3
+executing-red-team-engagement-planning,red-teaming,4,T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,,,,2
+executing-red-team-exercise,penetration-testing,5,T1059; T1078; T1190; T1592; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+exploiting-active-directory-certificate-services-esc1,red-teaming,5,T1059; T1068; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,File Metadata Consistency Validation; Certificate Analysis; Content Format Conversion; File Content Analysis; Platform Hardening,,,3
+exploiting-active-directory-with-bloodhound,red-teaming,5,T1059; T1078; T1190; T1592; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,,,3
+exploiting-adcs-with-certipy,red-teaming,1,T1649,1,PR.AA-05,,,,,2
+exploiting-api-injection-vulnerabilities,api-security,5,T1055; T1059; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-aws-with-pacu,cloud-security,1,T1078.004,1,PR.AA-05,,,,,2
+exploiting-bgp-hijacking-vulnerabilities,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+exploiting-broken-function-level-authorization,api-security,5,T1059.007; T1068; T1190; T1548; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-broken-link-hijacking,web-application-security,5,T1059.007; T1083; T1190; T1195; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-constrained-delegation-abuse,red-teaming,5,T1021; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+exploiting-deeplink-vulnerabilities,mobile-security,5,T1036; T1055; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+exploiting-excessive-data-exposure-in-api,api-security,5,T1027; T1059.007; T1070; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-http-request-smuggling,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-idor-vulnerabilities,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-insecure-data-storage-in-mobile,mobile-security,5,T1003; T1036; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,AML.T0057,,GOVERN-1.1; GOVERN-4.2; MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+exploiting-insecure-deserialization,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-ipv6-vulnerabilities,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+exploiting-jwt-algorithm-confusion-attack,api-security,5,T1055; T1059; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-kerberoasting-with-impacket,red-teaming,5,T1003; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+exploiting-mass-assignment-in-rest-apis,web-application-security,5,T1059.007; T1068; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-ms17-010-eternalblue-vulnerability,red-teaming,4,T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Platform Monitoring,,,3
+exploiting-nopac-cve-2021-42278-42287,red-teaming,5,T1059; T1068; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Platform Monitoring; Process Code Segment Verification; Stack Frame Canary Validation; Segment Address Offset Randomization; Process Analysis,,,3
+exploiting-nosql-injection-vulnerabilities,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-oauth-misconfiguration,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-prototype-pollution-in-javascript,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-race-condition-vulnerabilities,web-application-security,5,T1027; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-server-side-request-forgery,web-application-security,5,T1059.007; T1078.004; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-smb-vulnerabilities-with-metasploit,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+exploiting-sql-injection-vulnerabilities,penetration-testing,5,T1055; T1059; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+exploiting-sql-injection-with-sqlmap,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-template-injection-vulnerabilities,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-type-juggling-vulnerabilities,web-application-security,5,T1027; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-vulnerabilities-with-metasploit-framework,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+exploiting-websocket-vulnerabilities,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+exploiting-zerologon-vulnerability-cve-2020-1472,red-teaming,5,T1059; T1068; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Platform Monitoring; Process Code Segment Verification; Stack Frame Canary Validation; Segment Address Offset Randomization; Process Analysis,,,3
+extracting-browser-history-artifacts,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+extracting-config-from-agent-tesla-rat,malware-analysis,5,T1003; T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,AML.T0024; AML.T0056; AML.T0086,,GOVERN-1.1; MANAGE-3.1; MEASURE-2.7,,4
+extracting-credentials-from-memory-dump,digital-forensics,5,T1003; T1005; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,F1006; F1006.001; F1006.002; T1539; T1555; T1555.003,3
+extracting-iocs-from-malware-samples,malware-analysis,4,T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+extracting-memory-artifacts-with-rekall,security-operations,5,T1005; T1055; T1059; T1078; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+extracting-windows-event-logs-artifacts,digital-forensics,5,T1005; T1021; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+fleet-hunting-with-velociraptor,threat-hunting,1,T1059,1,DE.CM-01,,,,,2
+generating-and-analyzing-sboms,supply-chain-security,1,T1195.001,1,ID.AM-08,,,,,2
+generating-forensic-timelines-with-hayabusa,digital-forensics,1,T1059.001,1,RS.AN-03,,,,,2
+generating-threat-intelligence-reports,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+hardening-docker-containers-for-production,container-security,5,T1068; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+hardening-docker-daemon-configuration,container-security,5,T1525; T1553; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+hardening-linux-endpoint-with-cis-benchmark,endpoint-security,4,T1036; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+hardening-windows-endpoint-with-cis-benchmark,endpoint-security,4,T1036; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+hunting-advanced-persistent-threats,threat-intelligence,5,T1005; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+hunting-bootkits-in-efi-system-partition,hardware-firmware-security,1,T1542.003,1,DE.CM-01,,,,,2
+hunting-credential-stuffing-attacks,security-operations,5,T1003; T1059; T1078; T1110; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,F1006; F1006.002; T1110.003; T1110.004,3
+hunting-evtx-with-chainsaw,threat-hunting,1,T1059.001,1,DE.AE-02,,,,,2
+hunting-for-anomalous-powershell-execution,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,,,,2
+hunting-for-beaconing-with-frequency-analysis,threat-hunting,5,T1046; T1057; T1071; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,,,3
+hunting-for-cobalt-strike-beacons,threat-hunting,5,T1046; T1057; T1071; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,,,,2
+hunting-for-command-and-control-beaconing,threat-hunting,5,T1046; T1057; T1071; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,,,3
+hunting-for-data-exfiltration-indicators,threat-hunting,5,T1046; T1048; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,AML.T0024; AML.T0056,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+hunting-for-data-staging-before-exfiltration,threat-hunting,5,T1046; T1048; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Content Format Conversion; File Content Analysis; Platform Hardening; File Format Verification,,,3
+hunting-for-dcom-lateral-movement,threat-hunting,5,T1021; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+hunting-for-dcsync-attacks,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Platform Monitoring,,,3
+hunting-for-defense-evasion-via-timestomping,threat-hunting,5,T1027; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Content Format Conversion; File Content Analysis; Platform Hardening; File Format Verification,,,3
+hunting-for-dns-based-persistence,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,,,,2
+hunting-for-dns-tunneling-with-zeek,threat-hunting,5,T1046; T1048; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; DNS Traffic Analysis,,,3
+hunting-for-domain-fronting-c2-traffic,threat-hunting,5,T1046; T1057; T1071; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+hunting-for-lateral-movement-via-wmi,threat-hunting,5,T1021; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,,,,2
+hunting-for-living-off-the-cloud-techniques,threat-hunting,5,T1046; T1048; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+hunting-for-living-off-the-land-binaries,threat-hunting,5,T1027; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Application Protocol Command Analysis; Content Format Conversion,,,3
+hunting-for-lolbins-execution-in-endpoint-logs,threat-hunting,5,T1027; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Application Protocol Command Analysis; Content Format Conversion,,,3
+hunting-for-ntlm-relay-attacks,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+hunting-for-persistence-mechanisms-in-windows,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+hunting-for-persistence-via-wmi-subscriptions,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Platform Monitoring,,,3
+hunting-for-process-injection-techniques,threat-hunting,5,T1046; T1055; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+hunting-for-registry-persistence-mechanisms,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+hunting-for-registry-run-key-persistence,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+hunting-for-scheduled-task-persistence,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Execution Isolation; Process Termination; Hardware-based Process Isolation; Platform Monitoring; Process Suspension,,,3
+hunting-for-shadow-copy-deletion,threat-hunting,5,T1046; T1057; T1082; T1083; T1486,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Platform Hardening; Restore Object; Restore Configuration; Restore Software; Software Update,,,3
+hunting-for-spearphishing-indicators,threat-hunting,5,T1046; T1057; T1082; T1083; T1566,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,F1020.002; F1031; T1593; T1598; T1660,4
+hunting-for-startup-folder-persistence,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+hunting-for-supply-chain-compromise,threat-hunting,5,T1046; T1057; T1082; T1083; T1195,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Platform Hardening; Restore Object; Restore Software; Software Update; Asset Inventory,,,3
+hunting-for-suspicious-scheduled-tasks,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,,,,2
+hunting-for-t1098-account-manipulation,threat-hunting,5,T1003; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Token Binding; Restore Access; Application Protocol Command Analysis; Password Authentication; Biometric Authentication,,,3
+hunting-for-unusual-network-connections,threat-hunting,5,T1046; T1057; T1071; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,File Metadata Consistency Validation; Certificate Analysis; Application Protocol Command Analysis; Content Format Conversion; File Content Analysis,,,3
+hunting-for-unusual-service-installations,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Platform Hardening; System Configuration Permissions; Restore Object; Restore Database; Asset Inventory,,,3
+hunting-for-webshell-activity,threat-hunting,5,T1046; T1057; T1082; T1083; T1547,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Restore Access; Process Termination,,,3
+hunting-saas-sso-token-abuse,soc-operations,1,T1550.001,1,DE.CM-01,,,,,2
+implementing-aes-encryption-for-data-at-rest,cryptography,4,T1486; T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-alert-fatigue-reduction,soc-operations,5,T0816; T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+implementing-anti-phishing-training-program,phishing-defense,4,T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1031; F1032; T1598; T1660; T1672,3
+implementing-anti-ransomware-group-policy,ransomware-defense,5,T1059; T1078; T1190; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1018; T1219; T1531; T1660,3
+implementing-api-abuse-detection-with-rate-limiting,api-security,5,T1003; T1059.007; T1110; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+implementing-api-gateway-security-controls,api-security,5,T1059.007; T1078.004; T1190; T1530; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+implementing-api-key-security-controls,api-security,5,T1003; T1059.007; T1110; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-api-rate-limiting-and-throttling,api-security,5,T1003; T1059.007; T1110; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+implementing-api-schema-validation-security,api-security,5,T1055; T1059; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+implementing-api-security-posture-management,api-security,3,T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+implementing-api-security-testing-with-42crunch,api-security,3,T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+implementing-api-threat-protection-with-apigee,api-security,5,T1059.007; T1078.004; T1190; T1530; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+implementing-application-whitelisting-with-applocker,endpoint-security,5,T1027; T1036; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+implementing-aqua-security-for-container-scanning,devsecops,5,T1059.004; T1195; T1554; T1610; T1611,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+implementing-attack-path-analysis-with-xm-cyber,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-attack-surface-management,offensive-security,5,T1059; T1078; T1190; T1592; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,,,,2
+implementing-aws-config-rules-for-compliance,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-aws-iam-permission-boundaries,identity-access-management,5,T1078; T1078.004; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+implementing-aws-macie-for-data-classification,cloud-security,5,T1003; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0018; AML.T0043,,GOVERN-1.1; GOVERN-4.2; MAP-2.3; MEASURE-2.5; MEASURE-2.7,,4
+implementing-aws-nitro-enclave-security,cloud-security,5,T0816; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-aws-security-hub,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-aws-security-hub-compliance,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-azure-ad-privileged-identity-management,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005; F1005.002; F1006; T1110.003,3
+implementing-azure-defender-for-cloud,cloud-security,5,T1078.004; T1530; T1537; T1580; T1610,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-beyondcorp-zero-trust-access-model,zero-trust-architecture,5,T1059; T1078; T1078.004; T1190; T1530,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+implementing-bgp-security-with-rpki,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-browser-isolation-for-zero-trust,network-security,5,T1003; T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,F1007; F1007.002; F1007.003; T1185; T1557; T1660,3
+implementing-canary-tokens-for-network-intrusion,security-operations,5,T1021; T1059; T1078; T1190; T1550,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-cisa-zero-trust-maturity-model,zero-trust-architecture,3,T1059; T1078; T1190,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,GOVERN-1.1; GOVERN-1.7; GOVERN-4.2; MAP-1.1; MAP-2.3,,3
+implementing-cloud-dlp-for-data-protection,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7; MEASURE-2.8; MEASURE-2.9,,4
+implementing-cloud-security-posture-management,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-cloud-trail-log-analysis,cloud-security,5,T1068; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-cloud-vulnerability-posture-management,vulnerability-management,5,T1068; T1078.004; T1190; T1203; T1530,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-cloud-waf-rules,cloud-security,5,T0816; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-cloud-workload-protection,cloud-security,5,T1071; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-code-signing-for-artifacts,devsecops,5,T1059.004; T1195; T1554; T1610; T1611,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+implementing-conditional-access-policies-azure-ad,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+implementing-conduit-security-for-ot-remote-access,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-container-image-minimal-base-with-distroless,container-security,5,T1195; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-container-network-policies-with-calico,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-continuous-security-validation-with-bas,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+implementing-data-loss-prevention-with-microsoft-purview,data-protection,5,T1048; T1486; T1530; T1537; T1573,4,GV.PO-01; PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-ddos-mitigation-with-cloudflare,network-security,5,T1040; T1046; T1071; T1078.004; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-deception-based-detection-with-canarytoken,deception-technology,5,T1059; T1078; T1078.004; T1190; T1530,3,DE.AE-06; DE.CM-01; PR.IR-01,,,,,2
+implementing-delinea-secret-server-for-pam,identity-access-management,5,T1003; T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005; F1006; F1006.002; T1110; T1555.005,3
+implementing-device-posture-assessment-in-zero-trust,zero-trust-architecture,3,T1059; T1078; T1190,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+implementing-devsecops-security-scanning,application-security,5,T1059; T1078; T1190; T1610; T1611,4,ID.RA-01; PR.DS-10; PR.PS-01; PR.PS-04,,,,,2
+implementing-diamond-model-analysis,threat-intelligence,5,T0816; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+implementing-digital-signatures-with-ed25519,cryptography,3,T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-disk-encryption-with-bitlocker,endpoint-security,5,T1036; T1055; T1059; T1547; T1573,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+implementing-dmarc-dkim-spf-email-security,phishing-defense,4,T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,,2
+implementing-dragos-platform-for-ot-monitoring,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-ebpf-security-monitoring,security-operations,5,T1059; T1078; T1190; T1685.002; T1685.005,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-email-sandboxing-with-proofpoint,phishing-defense,5,T1027; T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,,2
+implementing-end-to-end-encryption-for-messaging,cryptography,4,T1486; T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-endpoint-detection-with-wazuh,security-operations,5,T1059; T1078; T1190; T1685.002; T1685.005,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,GOVERN-1.1; MANAGE-2.4; MANAGE-3.1; MEASURE-2.7; MEASURE-3.1,,3
+implementing-endpoint-dlp-controls,endpoint-security,5,T1036; T1048; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,AML.T0024; AML.T0056,,GOVERN-1.1; MANAGE-2.4; MANAGE-3.1; MAP-5.1; MEASURE-2.7,,4
+implementing-envelope-encryption-with-aws-kms,cryptography,5,T1078.004; T1530; T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-epss-score-for-vulnerability-prioritization,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-file-integrity-monitoring-with-aide,endpoint-security,4,T1036; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+implementing-fuzz-testing-in-cicd-with-aflplusplus,devsecops,5,T1005; T1059; T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-gcp-binary-authorization,cloud-security,5,T1078.004; T1530; T1537; T1580; T1610,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-gcp-organization-policy-constraints,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-gcp-vpc-firewall-rules,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-gdpr-data-protection-controls,compliance-governance,3,T1078; T1530; T1685.002,5,GV.OC-02; GV.PO-01; ID.AM-02; PR.AA-01; PR.DS-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7; MEASURE-2.8; MEASURE-2.9,,4
+implementing-gdpr-data-subject-access-request,privacy-compliance,3,T1059; T1078; T1190,3,GV.OC-05; GV.PO-01; PR.DS-01,,,,,2
+implementing-github-advanced-security-for-code-scanning,devsecops,3,T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+implementing-google-workspace-admin-security,identity-access-management,5,T1078; T1098; T1110; T1556; T1566,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005; F1006; T1550.001; T1660; T1672,3
+implementing-google-workspace-phishing-protection,phishing-defense,5,T1027; T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1020.002; F1031; F1032; T1598; T1660; T1672,3
+implementing-google-workspace-sso-configuration,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1004; F1006; T1110; T1110.004; T1539,3
+implementing-hardware-security-key-authentication,identity-and-access-management,5,T1003; T1059; T1078; T1110; T1190,3,PR.AA-01; PR.AA-02; PR.AA-05,AML.T0051; AML.T0054; AML.T0056,,GOVERN-6.1; MAP-5.1; MEASURE-2.5; MEASURE-2.7,,4
+implementing-hashicorp-vault-dynamic-secrets,identity-access-management,5,T1003; T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005.004; F1006.001; F1006.002; F1033; T1555; T1586,3
+implementing-hipaa-security-rule-safeguards,compliance-governance,5,T1048; T1078; T1486; T1530; T1566,7,DE.CM-01; GV.OC-03; GV.RM-01; ID.RA-01; ID.RA-05; PR.AA-01; PR.DS-01,,,,,2
+implementing-honeypot-for-ransomware-detection,ransomware-defense,5,T1059; T1078; T1190; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,File Metadata Consistency Validation; Content Format Conversion; File Content Analysis; Platform Hardening; File Format Verification,,F1018; F1033; F1047; T1219; T1586,4
+implementing-honeytokens-for-breach-detection,security-operations,5,T1003; T1059; T1078; T1110; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-ics-firewall-with-tofino,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-identity-governance-with-sailpoint,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005; F1005.002; F1006; F1033; F1042,3
+implementing-identity-verification-for-zero-trust,zero-trust-architecture,5,T1059; T1078; T1190; T1566; T1598,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,AML.T0052,,GOVERN-1.1; GOVERN-1.7; MAP-1.1,F1006; T1110.004; T1111; T1539; T1557; T1598,5
+implementing-iec-62443-security-zones,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-image-provenance-verification-with-cosign,container-security,5,T1195; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-immutable-backup-with-restic,ransomware-defense,5,T1059; T1078; T1190; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-infrastructure-as-code-security-scanning,devsecops,5,T1059.004; T1078.004; T1195; T1530; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+implementing-iso-27001-information-security-management,compliance-governance,3,T1078; T1530; T1685.002,5,GV.OC-01; GV.PO-01; GV.RM-01; ID.RA-01; PR.DS-01,,,,,2
+implementing-just-in-time-access-provisioning,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+implementing-jwt-signing-and-verification,cryptography,3,T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-kubernetes-network-policy-with-calico,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-kubernetes-pod-security-standards,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-llm-guardrails-for-security,ai-security,4,T1055; T1059; T1078; T1190,4,DE.AE-02; GV.OC-03; ID.RA-01; PR.PS-01,AML.T0051; AML.T0054; AML.T0056; AML.T0057; AML.T0062,Content Validation; Content Filtering; Content Excision; Application Hardening; Execution Isolation,GOVERN-1.1; GOVERN-6.1; MANAGE-2.4; MEASURE-2.5; MEASURE-2.7,,5
+implementing-log-forwarding-with-fluentd,security-operations,5,T1059; T1078; T1190; T1685.002; T1685.005,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-log-integrity-with-blockchain,security-operations,3,T1059; T1078; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-memory-protection-with-dep-aslr,endpoint-security,5,T1036; T1055; T1059; T1190; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+implementing-microsegmentation-with-guardicore,zero-trust-architecture,5,T1021; T1059; T1078; T1190; T1550,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+implementing-mimecast-targeted-attack-protection,phishing-defense,4,T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1020.002; F1032; T1598; T1660; T1672,3
+implementing-mitre-attack-coverage-mapping,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,Token Binding; Restore Access; Application Protocol Command Analysis; Password Authentication; Reissue Credential,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+implementing-mobile-application-management,mobile-security,5,T1036; T1056; T1059; T1078; T1610,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+implementing-mtls-for-zero-trust-services,security-operations,5,T1059; T1078; T1190; T1553; T1573,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-nerc-cip-compliance-controls,ot-ics-security,5,T1059; T1078; T1190; T1195; T1554,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-network-access-control,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-network-access-control-with-cisco-ise,network-security,5,T1027; T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-network-deception-with-honeypots,deception-technology,5,T1021; T1059; T1078; T1190; T1550,3,DE.AE-06; DE.CM-01; PR.IR-01,,,,,2
+implementing-network-intrusion-prevention-with-suricata,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-network-policies-for-kubernetes,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-network-segmentation-for-ot,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-network-segmentation-with-firewall-zones,network-security,5,T1021; T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-network-traffic-analysis-with-arkime,network-security,5,T1040; T1046; T1071; T1095; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-network-traffic-baselining,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-next-generation-firewall-with-palo-alto,network-security,5,T1040; T1046; T1071; T1553; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+implementing-opa-gatekeeper-for-policy-enforcement,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-ot-incident-response-playbook,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-ot-network-traffic-analysis-with-nozomi,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-pam-for-database-access,identity-access-management,5,T1003; T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005.004; F1006.002; F1033; T1110; T1586,3
+implementing-passwordless-auth-with-microsoft-entra,identity-access-management,5,T1078; T1098; T1110; T1556; T1566,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1004; F1006; T1110.004; T1111; T1557; T1660,3
+implementing-passwordless-authentication-with-fido2,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,AML.T0051; AML.T0054; AML.T0056,,GOVERN-6.1; MAP-5.1; MEASURE-2.5; MEASURE-2.7,,4
+implementing-patch-management-for-ot-systems,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-patch-management-workflow,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-pci-dss-compliance-controls,compliance-governance,3,T1078; T1530; T1685.002,5,DE.CM-01; GV.PO-01; ID.RA-01; PR.AA-01; PR.DS-01,,,,,2
+implementing-pod-security-admission-controller,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-policy-as-code-with-open-policy-agent,devsecops,5,T1059.004; T1195; T1554; T1610; T1611,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,GOVERN-1.1; MANAGE-3.1; MEASURE-2.7,,3
+implementing-privileged-access-management-with-cyberark,identity-access-management,5,T1003; T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005.002; F1006.002; F1033; T1110; T1586,3
+implementing-privileged-access-workstation,identity-and-access-management,3,T1059; T1078; T1190,3,PR.AA-01; PR.AA-02; PR.AA-05,,,,,2
+implementing-privileged-session-monitoring,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+implementing-proofpoint-email-security-gateway,phishing-defense,5,T1027; T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1005.006; F1029; F1032; T1598; T1660; T1672,3
+implementing-purdue-model-network-segmentation,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+implementing-ransomware-backup-strategy,ransomware-defense,5,T1003; T1059; T1078; T1110; T1190,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MANAGE-3.1; MAP-5.1; MEASURE-2.7; MEASURE-3.1,F1017.001; F1018; F1047; T1531,5
+implementing-ransomware-kill-switch-detection,ransomware-defense,5,T1059; T1078; T1190; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1017; F1018; F1047; T1219,3
+implementing-rapid7-insightvm-for-scanning,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-rbac-hardening-for-kubernetes,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-rsa-key-pair-management,cryptography,4,T1486; T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-runtime-application-self-protection,application-security,4,T1059; T1059.007; T1078; T1190,4,ID.RA-01; PR.DS-10; PR.PS-01; PR.PS-04,,,GOVERN-1.1; MANAGE-3.1; MEASURE-2.7,,3
+implementing-runtime-security-with-tetragon,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-saml-sso-with-okta,identity-access-management,5,T1078; T1098; T1110; T1553; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1004; F1006.003; T1539; T1550.001; T1586,3
+implementing-scim-provisioning-with-okta,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005.002; F1005.004; F1006.002; F1042; T1586,3
+implementing-secret-scanning-with-gitleaks,devsecops,5,T1003; T1059.004; T1110; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+implementing-secrets-management-with-vault,cloud-security,5,T1003; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-secrets-scanning-in-ci-cd,devsecops,3,T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+implementing-security-chaos-engineering,security-operations,5,T1027; T1059; T1070; T1078; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-security-information-sharing-with-stix2,threat-intelligence,5,T1027; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+implementing-security-monitoring-with-datadog,security-operations,5,T1059; T1078; T1190; T1685.002; T1685.005,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,GOVERN-1.1; GOVERN-4.2; MANAGE-3.1; MAP-2.3; MEASURE-2.7,,4
+implementing-semgrep-for-custom-sast-rules,devsecops,3,T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+implementing-siem-correlation-rules-for-apt,security-operations,5,T1021; T1059; T1078; T1190; T1550,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-siem-use-case-tuning,security-operations,5,T1059; T1078; T1190; T1685.002; T1685.005,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-siem-use-cases-for-detection,soc-operations,5,T0816; T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,Token Binding; Restore Access; Password Authentication; Reissue Credential; Strong Password Policy,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+implementing-sigstore-for-software-signing,supply-chain-security,5,T1059; T1078; T1190; T1610; T1611,4,GV.SC-01; GV.SC-03; GV.SC-06; GV.SC-07,,,,T1070; T1195; T1586; T1608; T1608.006,3
+implementing-soar-automation-with-phantom,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+implementing-soar-playbook-for-phishing,security-operations,5,T1059; T1078; T1190; T1566; T1598,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,F1020.002; F1032; T1598; T1660; T1672,3
+implementing-soar-playbook-with-palo-alto-xsoar,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+implementing-stix-taxii-feed-integration,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+implementing-supply-chain-security-with-in-toto,container-security,5,T1195; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+implementing-syslog-centralization-with-rsyslog,security-operations,5,T1059; T1078; T1190; T1486; T1573,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+implementing-taxii-server-with-opentaxii,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+implementing-threat-intelligence-lifecycle-management,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+implementing-threat-modeling-with-mitre-attack,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+implementing-ticketing-system-for-incidents,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+implementing-usb-device-control-policy,endpoint-security,5,T1036; T1048; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+implementing-velociraptor-for-ir-collection,incident-response,5,T1005; T1070; T1078; T1486; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+implementing-vulnerability-management-with-greenbone,vulnerability-management,4,T1046; T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-vulnerability-remediation-sla,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-vulnerability-sla-breach-alerting,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+implementing-web-application-logging-with-modsecurity,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+implementing-zero-knowledge-proof-for-authentication,cryptography,3,T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+implementing-zero-standing-privilege-with-cyberark,identity-access-management,5,T1078; T1078.004; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+implementing-zero-trust-dns-with-nextdns,zero-trust-architecture,5,T1059; T1078; T1190; T1486; T1573,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+implementing-zero-trust-for-saas-applications,zero-trust-architecture,5,T1059; T1078; T1078.004; T1190; T1530,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+implementing-zero-trust-in-cloud,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-zero-trust-network-access,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+implementing-zero-trust-network-access-with-zscaler,zero-trust-architecture,3,T1059; T1078; T1190,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+implementing-zero-trust-with-beyondcorp,zero-trust,5,T1021; T1078; T1078.004; T1550; T1556,3,PR.AA-01; PR.AA-05; PR.IR-01,,,,,2
+implementing-zero-trust-with-hashicorp-boundary,zero-trust-architecture,5,T1003; T1059; T1078; T1110; T1190,4,GV.PO-01; PR.AA-01; PR.AA-05; PR.IR-01,,,,F1033; T1110; T1110.004; T1219; T1586,3
+integrating-dast-with-owasp-zap-in-pipeline,devsecops,3,T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+integrating-sast-into-github-actions-pipeline,devsecops,3,T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+intercepting-mobile-traffic-with-burpsuite,mobile-security,4,T1036; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+investigating-insider-threat-indicators,soc-operations,5,T1048; T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+investigating-phishing-email-incident,soc-operations,5,T1078; T1566; T1598; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,F1006.002; F1020.002; T1539; T1598; T1660; T1672,3
+investigating-ransomware-attack-artifacts,digital-forensics,5,T1005; T1070; T1074; T1119; T1486,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,F1017.001; F1018; T1070; T1110; T1660,3
+managing-cloud-identity-with-okta,cloud-security,5,T1078.004; T1530; T1537; T1566; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1006; F1006.002; T1110.003; T1110.004; T1539; T1550.001,3
+managing-intelligence-lifecycle,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+managing-third-party-vendor-risk,compliance-governance,5,T1078; T1190; T1195; T1199; T1567,6,GV.OC-03; GV.SC-01; GV.SC-04; GV.SC-06; GV.SC-07; ID.RA-05,,,,,2
+mapping-attack-paths-with-bloodhound-ce,red-teaming,1,T1069,1,ID.AM-03,,,,,2
+mapping-mitre-attack-techniques,threat-intelligence,5,T1589; T1591; T1592; T1593; T1685.002,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0066; AML.T0070; AML.T0082,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+migrating-to-post-quantum-cryptography,cryptography,1,T1573,1,PR.DS-02,,,,,2
+modeling-threats-with-opencti,threat-intelligence,1,T1589,1,ID.RA-03,,,,,2
+monitoring-darkweb-sources,threat-intelligence,5,T1003; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,F1029; T1110.004; T1555.003; T1593; T1650,5
+monitoring-scada-modbus-traffic-anomalies,ot-security,4,T0816; T0830; T0836; T1595,3,DE.CM-01; ID.AM-05; PR.IR-01,,,,,2
+moving-laterally-with-netexec,penetration-testing,1,T1021.002,1,DE.CM-01,,,,,2
+operating-havoc-c2,red-teaming,1,T1071.001,1,DE.CM-01,,,,,2
+operating-sliver-c2,red-teaming,1,T1071.001,1,DE.CM-01,,,,,2
+operationalizing-misp-threat-feeds,threat-intelligence,1,T1589,1,ID.RA-02,,,,,2
+orchestrating-llm-attacks-with-pyrit,ai-security,0,,0,,AML.T0051; AML.T0054,,MEASURE-2.7,,2
+parsing-artifacts-with-eric-zimmerman-tools,digital-forensics,1,T1112,1,RS.AN-03,,,,,2
+performing-access-recertification-with-saviynt,identity-access-management,5,T1071; T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005; F1005.002; F1005.007; F1033; T1586,3
+performing-access-review-and-certification,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+performing-active-directory-bloodhound-analysis,red-teaming,5,T1059; T1068; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,,,3
+performing-active-directory-compromise-investigation,incident-response,5,T1021; T1070; T1078; T1486; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Platform Monitoring,,,3
+performing-active-directory-forest-trust-attack,red-team,5,T1059; T1078; T1190; T1558.003; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,,,,2
+performing-active-directory-penetration-test,penetration-testing,5,T1059; T1068; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+performing-active-directory-vulnerability-assessment,vulnerability-management,5,T1068; T1134; T1190; T1203; T1548,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,Restore Object; Network Traffic Policy Mapping; Restore Configuration; Access Modeling; Operational Activity Mapping,,,3
+performing-adversary-in-the-middle-phishing-detection,phishing-defense,5,T1003; T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1004; F1006; T1185; T1539; T1557; T1660,3
+performing-agentless-vulnerability-scanning,vulnerability-management,5,T1068; T1078.004; T1190; T1203; T1530,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,GOVERN-1.1; MANAGE-3.1; MEASURE-2.7,,3
+performing-ai-driven-osint-correlation,threat-intelligence,5,T1589; T1591; T1592; T1593; T1595,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0051; AML.T0054; AML.T0056,Identifier Analysis; URL Analysis; Identifier Reputation Analysis; User Behavior Analysis; Content Validation,GOVERN-6.1; MAP-5.1; MEASURE-2.5; MEASURE-2.7,,5
+performing-alert-triage-with-elastic-siem,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,Token Binding; Restore Access; Application Protocol Command Analysis; Password Authentication; Reissue Credential,,,3
+performing-android-app-static-analysis-with-mobsf,mobile-security,4,T1036; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+performing-api-fuzzing-with-restler,api-security,5,T1055; T1059; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-api-inventory-and-discovery,api-security,5,T1059.007; T1078.004; T1190; T1530; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-api-rate-limiting-bypass,api-security,5,T1027; T1055; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-api-security-testing-with-postman,api-security,5,T1055; T1059; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-arp-spoofing-attack-simulation,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-asset-criticality-scoring-for-vulns,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+performing-authenticated-scan-with-openvas,vulnerability-management,5,T1003; T1068; T1110; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+performing-authenticated-vulnerability-scan,vulnerability-management,5,T1003; T1068; T1110; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+performing-automated-malware-analysis-with-cape,malware-analysis,5,T1027; T1055; T1070; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+performing-aws-account-enumeration-with-scout-suite,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-aws-privilege-escalation-assessment,cloud-security,5,T1068; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-bandwidth-throttling-attack-simulation,network-security,4,T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-binary-exploitation-analysis,offensive-security,3,T1059; T1078; T1190,3,DE.AE-07; GV.OV-02; ID.RA-01,,,,,2
+performing-blind-ssrf-exploitation,web-application-security,5,T1059.007; T1078.004; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-bluetooth-security-assessment,wireless-security,2,T1040; T1557,3,DE.CM-01; ID.AM-03; PR.IR-01,,,,,2
+performing-brand-monitoring-for-impersonation,threat-intelligence,5,T1566; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,F1020.002; F1032; T1583.001; T1583.008; T1593; T1672,3
+performing-clickjacking-attack-test,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,AML.T0024; AML.T0035,,MAP-5.1; MEASURE-2.8,,4
+performing-cloud-asset-inventory-with-cartography,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-cloud-forensics-investigation,digital-forensics,5,T1005; T1070; T1074; T1078.004; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-cloud-forensics-with-aws-cloudtrail,cloud-security,5,T1003; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-cloud-incident-containment-procedures,incident-response,5,T1021; T1070; T1078; T1486; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,Restore Access; Password Authentication; Biometric Authentication; Strong Password Policy; Restore User Account Access,,,3
+performing-cloud-log-forensics-with-athena,cloud-security,5,T1021; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-cloud-native-forensics-with-falco,cloud-security,5,T1068; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-cloud-native-threat-hunting-with-aws-detective,cloud-security,5,T1071; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-cloud-penetration-testing-with-pacu,cloud-security,5,T1068; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-cloud-storage-forensic-acquisition,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-container-escape-detection,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+performing-container-image-hardening,devsecops,5,T1059.004; T1195; T1554; T1610; T1611,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+performing-container-security-scanning-with-trivy,container-security,5,T1195; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+performing-content-security-policy-bypass,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-credential-access-with-lazagne,red-teaming,5,T1021; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,File Metadata Consistency Validation; Content Format Conversion; File Content Analysis; Platform Hardening; File Format Verification,,F1006; F1006.002; T1539; T1555; T1555.003; T1555.005,4
+performing-cryptographic-audit-of-application,cryptography,3,T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,F1004; F1006.001; T1555; T1557,3
+performing-csrf-attack-simulation,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-cve-prioritization-with-kev-catalog,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-dark-web-monitoring-for-threats,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+performing-deception-technology-deployment,soc-operations,5,T1021; T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+performing-directory-traversal-testing,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-disk-forensics-investigation,incident-response,5,T1005; T1070; T1078; T1486; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+performing-dmarc-policy-enforcement-rollout,phishing-defense,4,T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,,2
+performing-dns-enumeration-and-zone-transfer,network-security,5,T1040; T1046; T1071; T1557; T1595,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-dns-tunneling-detection,security-operations,5,T1041; T1048; T1059; T1078; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+performing-docker-bench-security-assessment,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+performing-dynamic-analysis-of-android-app,mobile-security,5,T1027; T1036; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+performing-dynamic-analysis-with-any-run,malware-analysis,5,T1027; T1055; T1140; T1497; T1591,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+performing-endpoint-forensics-investigation,endpoint-security,5,T1005; T1036; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+performing-endpoint-vulnerability-remediation,endpoint-security,4,T1036; T1055; T1059; T1547,4,DE.CM-01; PR.IR-01; PR.PS-01; PR.PS-02,,,,,2
+performing-entitlement-review-with-sailpoint-iiq,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005; F1005.002; F1005.007; F1033; T1586,3
+performing-external-network-penetration-test,penetration-testing,5,T1059; T1078; T1190; T1592; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+performing-false-positive-reduction-in-siem,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,Token Binding; Restore Access; Password Authentication; Reissue Credential; Strong Password Policy,,,3
+performing-file-carving-with-foremost,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-firmware-extraction-with-binwalk,firmware-analysis,5,T1003; T1059; T1078; T1110; T1190,3,DE.AE-02; ID.RA-01; PR.PS-01,,,,F1006.001; F1006.002; F1029; T1110.001; T1555,3
+performing-firmware-malware-analysis,malware-analysis,5,T1027; T1055; T1140; T1497; T1505.003,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+performing-fuzzing-with-aflplusplus,application-security,4,T1005; T1059; T1078; T1190,4,ID.RA-01; PR.DS-10; PR.PS-01; PR.PS-04,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-gcp-penetration-testing-with-gcpbucketbrute,cloud-security,5,T1068; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-gcp-security-assessment-with-forseti,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,GOVERN-1.1; GOVERN-4.2; MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-graphql-depth-limit-attack,api-security,3,T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-graphql-introspection-attack,api-security,4,T1059.007; T1110; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-graphql-security-assessment,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-hardware-security-module-integration,cryptography,5,T1078.004; T1530; T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-hash-cracking-with-hashcat,cryptography,3,T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+performing-http-parameter-pollution-attack,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-ics-asset-discovery-with-claroty,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-indicator-lifecycle-management,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+performing-initial-access-with-evilginx3,red-teaming,5,T1003; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,F1004; F1006; T1111; T1539; T1557; T1583.001; T1660,4
+performing-insider-threat-investigation,incident-response,5,T1048; T1070; T1078; T1486; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+performing-ioc-enrichment-automation,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+performing-ios-app-security-assessment,mobile-security,5,T1003; T1036; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+performing-iot-security-assessment,penetration-testing,5,T1059; T1078; T1078.004; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+performing-ip-reputation-analysis-with-shodan,threat-intelligence,5,T1589; T1591; T1592; T1593; T1595,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+performing-jwt-none-algorithm-attack,api-security,5,T1027; T1059.007; T1070; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-kerberoasting-attack,red-teaming,5,T1003; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,,,3
+performing-kubernetes-cis-benchmark-with-kube-bench,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+performing-kubernetes-etcd-security-assessment,container-security,5,T1525; T1573; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+performing-kubernetes-penetration-testing,container-security,4,T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+performing-lateral-movement-detection,soc-operations,5,T1021; T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,Token Binding; Execution Isolation; Restore Access; Application Protocol Command Analysis; Process Termination,,,3
+performing-lateral-movement-with-wmiexec,red-teaming,5,T1021; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Executable Denylisting; Execution Isolation; Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis,,,3
+performing-linux-log-forensics-investigation,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-log-analysis-for-forensic-investigation,digital-forensics,5,T1005; T1070; T1074; T1119; T1685.002,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-log-source-onboarding-in-siem,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+performing-malware-hash-enrichment-with-virustotal,threat-intelligence,5,T1027; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+performing-malware-ioc-extraction,threat-intelligence,5,T1071; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+performing-malware-persistence-investigation,digital-forensics,5,T1005; T1070; T1074; T1119; T1547,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-malware-triage-with-yara,malware-analysis,5,T0816; T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+performing-memory-forensics-with-volatility3,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-memory-forensics-with-volatility3-plugins,malware-analysis,5,T1003; T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+performing-mobile-app-certificate-pinning-bypass,mobile-security,5,T1027; T1036; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+performing-mobile-device-forensics-with-cellebrite,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-network-forensics-with-wireshark,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-network-packet-capture-analysis,digital-forensics,5,T1005; T1048; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-network-traffic-analysis-with-tshark,network-security,5,T1005; T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-network-traffic-analysis-with-zeek,network-security,5,T1040; T1046; T1071; T1557; T1685.002,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-nist-csf-maturity-assessment,compliance-governance,3,T1078; T1530; T1685.002,5,GV.OC-01; GV.OV-01; GV.PO-01; GV.RM-01; ID.RA-01,,,,,2
+performing-oauth-scope-minimization-review,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1004; F1005.001; F1006.001; F1023; T1539; T1550.001,3
+performing-oil-gas-cybersecurity-assessment,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-open-source-intelligence-gathering,red-teaming,5,T1059; T1078; T1190; T1592; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,,,,2
+performing-osint-with-spiderfoot,threat-intelligence,5,T1589; T1591; T1592; T1593; T1595,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+performing-ot-network-security-assessment,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-ot-vulnerability-assessment-with-claroty,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-ot-vulnerability-scanning-safely,ot-ics-security,5,T0816; T1046; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-packet-injection-attack,network-security,5,T1040; T1046; T1055; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-paste-site-monitoring-for-credentials,threat-intelligence,5,T1003; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,F1029; T1110.004; T1555.003; T1593; T1593.002; T1650,3
+performing-phishing-simulation-with-gophish,phishing-defense,4,T1036; T1534; T1566; T1598,4,DE.AE-02; DE.CM-09; PR.AT-01; RS.CO-02,,,,F1020.002; F1031; T1557; T1583.001; T1598; T1660,3
+performing-physical-intrusion-assessment,red-teaming,5,T1027; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Platform Hardening; Hardware Component Inventory; Electromagnetic Radiation Hardening; RF Shielding; Asset Inventory,,,3
+performing-plc-firmware-security-analysis,ot-ics-security,5,T1003; T1059; T1078; T1110; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-post-quantum-cryptography-migration,cryptography,4,T1040; T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+performing-power-grid-cybersecurity-assessment,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-privacy-impact-assessment,privacy-compliance,3,T1059; T1078; T1190,3,GV.OC-05; GV.PO-01; PR.DS-01,,,,,2
+performing-privilege-escalation-assessment,penetration-testing,5,T1059; T1068; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Restore Access; Password Authentication,,,3
+performing-privilege-escalation-on-linux,red-teaming,5,T1059; T1068; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,Restore Object; Network Traffic Policy Mapping; Restore Configuration; Access Modeling; Operational Activity Mapping,,,3
+performing-privileged-account-access-review,identity-access-management,4,T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+performing-privileged-account-discovery,identity-access-management,5,T1078; T1078.004; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+performing-purple-team-atomic-testing,purple-team,3,T1059; T1078; T1190,3,DE.AE-07; GV.OV-02; ID.RA-01,AML.T0066; AML.T0070; AML.T0082,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+performing-purple-team-exercise,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+performing-ransomware-response,incident-response,5,T1070; T1078; T1486; T1489; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,F1006; F1017; F1018; F1025.003; T1070,3
+performing-ransomware-tabletop-exercise,ransomware-defense,5,T1059; T1078; T1190; T1486; T1490,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1017.001; F1018; F1047; T1531,3
+performing-red-team-phishing-with-gophish,security-operations,5,T1003; T1059; T1078; T1110; T1190,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,F1006.002; F1020.002; T1583.001; T1598; T1660,3
+performing-red-team-with-covenant,red-team,5,T1021; T1059; T1078; T1190; T1595,3,DE.AE-07; GV.OV-02; ID.RA-01,,,,,2
+performing-s7comm-protocol-security-analysis,ot-ics-security,5,T1059; T1078; T1190; T1685.002; T1685.005,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-sca-dependency-scanning-with-snyk,devsecops,3,T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+performing-scada-hmi-security-assessment,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+performing-second-order-sql-injection,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-security-headers-audit,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-serverless-function-security-review,cloud-security,5,T1055; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+performing-service-account-audit,identity-access-management,5,T1069; T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,,2
+performing-service-account-credential-rotation,identity-access-management,5,T1003; T1078; T1098; T1110; T1556,4,PR.AA-01; PR.AA-02; PR.AA-05; PR.AA-06,,,,F1005; F1006.001; F1006.002; F1023; T1110,3
+performing-soap-web-service-security-testing,api-security,5,T1055; T1059; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-soc-tabletop-exercise,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+performing-soc2-type2-audit-preparation,governance-risk-compliance,5,T1059; T1071; T1078; T1095; T1190,4,GV.OC-01; GV.OV-01; GV.PO-01; GV.RM-01,,,,,2
+performing-sqlite-database-forensics,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-ssl-certificate-lifecycle-management,cryptography,4,T1040; T1553; T1573; T1600,3,PR.DS-01; PR.DS-02; PR.DS-10,,,,,2
+performing-ssl-stripping-attack,network-security,5,T1040; T1046; T1071; T1557; T1573,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-ssl-tls-inspection-configuration,network-security,5,T1040; T1046; T1071; T1557; T1573,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-ssl-tls-security-assessment,network-security,5,T1040; T1046; T1071; T1553; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-ssrf-vulnerability-exploitation,security-operations,5,T1059; T1078; T1078.004; T1190; T1530,4,DE.AE-02; DE.CM-01; GV.OV-01; RS.MA-01,,,,,2
+performing-static-malware-analysis-with-pe-studio,malware-analysis,5,T0816; T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+performing-steganography-detection,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-subdomain-enumeration-with-subfinder,web-application-security,5,T1059.007; T1083; T1190; T1505.003; T1595,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-supply-chain-attack-simulation,application-security,5,T1059; T1078; T1190; T1195; T1554,4,ID.RA-01; PR.DS-10; PR.PS-01; PR.PS-04,,,,,2
+performing-thick-client-application-penetration-test,penetration-testing,5,T1003; T1059; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-threat-emulation-with-atomic-red-team,threat-intelligence,5,T1589; T1591; T1592; T1593; T1685.002,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,AML.T0066; AML.T0070; AML.T0082,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+performing-threat-hunting-with-elastic-siem,soc-operations,5,T1027; T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,Application Protocol Command Analysis; Network Isolation; Network Traffic Analysis; Client-server Payload Profiling; Network Traffic Community Deviation,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,5
+performing-threat-hunting-with-yara-rules,threat-hunting,5,T1005; T1046; T1057; T1082; T1083,4,DE.AE-02; DE.AE-07; DE.CM-01; ID.RA-05,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+performing-threat-intelligence-sharing-with-misp,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+performing-threat-landscape-assessment-for-sector,threat-intelligence,5,T1566; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,File Metadata Consistency Validation; Application Protocol Command Analysis; Identifier Analysis; Content Format Conversion; Message Analysis,,,3
+performing-threat-modeling-with-owasp-threat-dragon,devsecops,3,T1059.004; T1195; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+performing-timeline-reconstruction-with-plaso,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-user-behavior-analytics,soc-operations,5,T0816; T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+performing-vlan-hopping-attack,network-security,5,T1027; T1040; T1046; T1071; T1557,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-vulnerability-scanning-with-nessus,penetration-testing,5,T1003; T1059; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+performing-web-application-firewall-bypass,web-application-security,5,T1027; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-web-application-penetration-test,penetration-testing,4,T1059; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+performing-web-application-scanning-with-nikto,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+performing-web-application-vulnerability-triage,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+performing-web-cache-deception-attack,web-application-security,5,T1059.007; T1078.004; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-web-cache-poisoning-attack,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+performing-wifi-password-cracking-with-aircrack,network-security,5,T1040; T1046; T1071; T1557; T1591,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-windows-artifact-analysis-with-eric-zimmerman-tools,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,,,,,2
+performing-wireless-network-penetration-test,penetration-testing,5,T1059; T1078; T1190; T1591; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+performing-wireless-security-assessment-with-kismet,network-security,5,T1040; T1046; T1071; T1557; T1573,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+performing-yara-rule-development-for-detection,malware-analysis,4,T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+post-exploiting-microsoft-graph-with-graphrunner,identity-access-management,1,T1098,1,PR.AA-05,,,,,2
+prioritizing-vulnerabilities-with-cvss-scoring,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+processing-stix-taxii-feeds,threat-intelligence,4,T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+profiling-threat-actor-groups,threat-intelligence,5,T1566; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,,2
+recovering-deleted-files-with-photorec,digital-forensics,5,T1005; T1059; T1070; T1074; T1119,3,DE.AE-02; RS.AN-03; RS.MA-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+recovering-from-ransomware-attack,ransomware-defense,5,T1003; T1059; T1078; T1110; T1190,4,PR.DS-11; PR.IR-01; RC.RP-01; RS.MA-01,,,,F1005; F1018; T1219; T1531,3
+red-teaming-llms-with-garak,ai-security,0,,0,,AML.T0051; AML.T0054,,MEASURE-2.7,,2
+relaying-ntlm-for-adcs-esc8,red-teaming,1,T1557.001,1,DE.CM-01,,,,,2
+remediating-s3-bucket-misconfiguration,cloud-security,5,T1078.004; T1530; T1537; T1573; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+reverse-engineering-android-malware-with-jadx,malware-analysis,5,T1027; T1055; T1068; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+reverse-engineering-dotnet-malware-with-dnspy,malware-analysis,4,T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+reverse-engineering-ios-app-with-frida,mobile-security,5,T1036; T1056; T1059; T1078; T1573,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+reverse-engineering-malware-with-ghidra,malware-analysis,5,T1027; T1055; T1070; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+reverse-engineering-ransomware-encryption-routine,malware-analysis,5,T1027; T1055; T1140; T1486; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,File Metadata Consistency Validation; Content Format Conversion; File Content Analysis; Platform Hardening; File Format Verification,,F1018; F1047; T1219,4
+reverse-engineering-rust-malware,malware-analysis,4,T1027; T1055; T1140; T1497,4,DE.AE-02; DE.CM-01; ID.RA-01; RS.AN-03,,,,,2
+scanning-container-images-with-grype,container-security,5,T1195; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+scanning-containers-with-trivy-in-cicd,devsecops,5,T1059.004; T1195; T1554; T1610; T1611,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+scanning-docker-images-with-trivy,container-security,5,T1190; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+scanning-iac-and-images-with-trivy,devsecops,1,T1525,1,ID.RA-01,,,,,2
+scanning-infrastructure-with-nessus,vulnerability-management,4,T1046; T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+scanning-kubernetes-manifests-with-kubesec,container-security,5,T1068; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+scanning-network-with-nmap-advanced,network-security,5,T1040; T1046; T1071; T1557; T1595,4,DE.CM-01; ID.AM-03; PR.DS-02; PR.IR-01,,,,,2
+securing-agentic-ai-tool-invocation,ai-security,0,,0,,AML.T0053,,GOVERN-1.3,,2
+securing-api-gateway-with-aws-waf,cloud-security,5,T0816; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+securing-aws-iam-permissions,cloud-security,5,T1003; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,F1005.004; F1006.001; F1006.002; T1110.003; T1550.001,3
+securing-aws-lambda-execution-roles,cloud-security,4,T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+securing-azure-with-microsoft-defender,cloud-security,5,T1078.004; T1530; T1537; T1580; T1610,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+securing-container-registry-images,cloud-security,5,T1078.004; T1530; T1537; T1580; T1610,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+securing-container-registry-with-harbor,container-security,5,T1190; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+securing-github-actions-workflows,devsecops,5,T1059.004; T1068; T1195; T1548; T1554,4,GV.SC-07; ID.IM-04; PR.PS-01; PR.PS-04,,,,,2
+securing-helm-chart-deployments,container-security,5,T1195; T1525; T1609; T1610; T1611,4,DE.CM-01; ID.AM-08; PR.IR-01; PR.PS-01,,,,,2
+securing-historian-server-in-ot-environment,ot-ics-security,5,T0816; T1055; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+securing-kubernetes-on-cloud,cloud-security,5,T1078.004; T1530; T1537; T1580; T1610,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+securing-remote-access-to-ot-environment,ot-ics-security,5,T0816; T0836; T1059; T1078; T1190,4,DE.CM-01; GV.OC-02; ID.AM-05; PR.IR-01,,,,,2
+securing-serverless-functions,cloud-security,5,T1003; T1078.004; T1530; T1537; T1580,4,DE.CM-01; GV.SC-06; ID.AM-08; PR.IR-01,,,,,2
+testing-android-intents-for-vulnerabilities,mobile-security,5,T1036; T1055; T1056; T1059; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+testing-api-authentication-weaknesses,api-security,5,T1003; T1059.007; T1110; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-api-for-broken-object-level-authorization,api-security,5,T1027; T1059.007; T1070; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-api-for-mass-assignment-vulnerability,api-security,5,T0816; T0836; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-api-security-with-owasp-top-10,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-cors-misconfiguration,web-application-security,5,T1003; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-broken-access-control,web-application-security,5,T1059.007; T1068; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-business-logic-vulnerabilities,web-application-security,5,T1059.007; T1068; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-email-header-injection,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-host-header-injection,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-json-web-token-vulnerabilities,web-application-security,5,T1059.007; T1068; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-open-redirect-vulnerabilities,web-application-security,5,T1059.007; T1083; T1190; T1505.003; T1566,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-sensitive-data-exposure,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,AML.T0066; AML.T0070; AML.T0082,,MANAGE-2.4; MAP-5.1; MEASURE-2.7,,4
+testing-for-system-prompt-leakage,ai-security,0,,0,,AML.T0057,,MEASURE-2.7,,2
+testing-for-xml-injection-vulnerabilities,web-application-security,5,T1055; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-xss-vulnerabilities,penetration-testing,5,T1055; T1059; T1078; T1190; T1595,4,DE.AE-07; GV.OV-02; ID.RA-01; ID.RA-06,,,,,2
+testing-for-xss-vulnerabilities-with-burpsuite,web-application-security,4,T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-for-xxe-injection-vulnerabilities,web-application-security,5,T1048; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-jwt-token-security,web-application-security,5,T1027; T1059.007; T1083; T1190; T1505.003,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-mobile-api-authentication,mobile-security,5,T1036; T1056; T1059; T1068; T1078,4,DE.CM-09; ID.RA-01; PR.AA-05; PR.PS-01,,,,,2
+testing-oauth2-implementation-flaws,api-security,5,T1027; T1059.007; T1070; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+testing-prompt-injection-in-rag-pipelines,ai-security,0,,0,,AML.T0051,,MEASURE-2.7,,2
+testing-ransomware-recovery-procedures,incident-response,5,T1070; T1078; T1486; T1489; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,F1017.001; F1018; F1047; T1531,3
+testing-websocket-api-security,api-security,5,T1055; T1059; T1059.007; T1190; T1552.001,4,DE.CM-01; ID.RA-01; PR.DS-10; PR.PS-01,,,,,2
+tracking-threat-actor-infrastructure,threat-intelligence,5,T1566; T1589; T1591; T1592; T1593,4,DE.AE-02; DE.CM-01; ID.RA-01; ID.RA-05,,,,F1020.002; T1583.001; T1583.003; T1583.008; T1593; T1608.006,3
+triaging-security-alerts-in-splunk,soc-operations,4,T1078; T1566; T1685.002; T1685.005,4,DE.AE-02; DE.AE-06; DE.CM-01; RS.MA-01,,,,,2
+triaging-security-incident,incident-response,4,T1070; T1078; T1486; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,Executable Denylisting; Execution Isolation; File Metadata Consistency Validation; Content Format Conversion; File Content Analysis,,,3
+triaging-security-incident-with-ir-playbook,incident-response,4,T1070; T1078; T1486; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,,2
+triaging-vulnerabilities-with-ssvc-framework,vulnerability-management,3,T1068; T1190; T1203,4,ID.IM-02; ID.RA-01; ID.RA-02; ID.RA-06,,,,,2
+triaging-windows-with-kape,digital-forensics,1,T1005,1,RS.AN-03,,,,,2
+validating-backup-integrity-for-recovery,incident-response,5,T1070; T1078; T1486; T1489; T1490,4,RC.RP-01; RS.AN-03; RS.MA-01; RS.MA-02,,,,F1017.001; F1018; F1047; T1531,3
+validating-tpm-measured-boot-attestation,hardware-firmware-security,1,T1542,1,PR.PS-01,,,,,2
+verifying-build-provenance-with-slsa-sigstore,supply-chain-security,1,T1195,1,PR.DS-01,,,,,2

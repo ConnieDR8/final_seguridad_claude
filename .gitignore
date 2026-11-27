@@ -1,0 +1,46 @@
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno y secretos (NUNCA subir API keys)
+.env
+*.key
+
+# Repositorios externos clonados para pruebas
+Anthropic-Cybersecurity-Skills/
+proteus-repo/
+
+# Archivos temporales de Docker / Sandbox
+sandbox_tmp/
+*.log
+
+# Variantes de variables de entorno
+.env.*
+!.env.example
+
+# Node.js y TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Cache y pruebas de Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Certificados y claves privadas
+*.pem
+*.pfx
+*.p12
+
+# Configuraciones locales de Claude
+.claude/settings.local.json
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.tmp
