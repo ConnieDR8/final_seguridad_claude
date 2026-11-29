@@ -11,8 +11,8 @@
                   "source_path":  "skills/analyzing-web-server-logs-for-intrusion/SKILL.md",
                   "local_path":  "03-lab-claude-recon-49-50/.claude/skills/analyzing-web-server-logs-for-intrusion/SKILL.md",
                   "sha256":  "C38E659C6294024622A52A0D6C5170742C636690BF1DE42F26B0E479C0215CA6",
-                  "upstream_commit":  null,
-                  "upstream_integrity_verified":  false
+                  "upstream_commit":  "54a798831d2266a3ca61ce68a7acb80b81160d57",
+                  "upstream_integrity_verified":  true
               },
     "agent":  {
                   "provider":  "Anthropic",
