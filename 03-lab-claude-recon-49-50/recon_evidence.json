@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-11-29T06:09:25-05:00",
+  "target": "http://127.0.0.1:57693",
+  "guardrail_check": "Socket propio enlazado a loopback y rutas sintéticas fijas",
+  "skill_metadata_consulted": [
+    {
+      "directory": "scanning-network-with-nmap-advanced",
+      "fields": {
+        "name": "scanning-network-with-nmap-advanced",
+        "version": "1.0"
+      },
+      "status": "consultado"
+    },
+    {
+      "directory": "conducting-external-reconnaissance-with-osint",
+      "fields": {
+        "name": "conducting-external-reconnaissance-with-osint",
+        "version": "1.0.0"
+      },
+      "status": "consultado"
+    }
+  ],
+  "skills_executed": [],
+  "tools_used": [
+    "Python (biblioteca estándar)"
+  ],
+  "http_headers": {
+    "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+    "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+    "content-type": "text/html",
+    "x-powered-by": "PHP/8.1.2-Lab",
+    "x-lab-environment": "URP-Cybersecurity-Sandbox"
+  },
+  "html_comment_leak": "TODO: remove /admin-console and /api/v1/status",
+  "http_status_counts": {
+    "200": 5,
+    "401": 1,
+    "404": 1
+  },
+  "enumerated_endpoints": [
+    {
+      "path": "/",
+      "status": 200,
+      "headers": {
+        "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+        "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+        "content-type": "text/html",
+        "x-powered-by": "PHP/8.1.2-Lab",
+        "x-lab-environment": "URP-Cybersecurity-Sandbox"
+      },
+      "body": "<html><head><title>DVWA Lab Target - Internal Portal v2.4</title></head><body><h1>Lab Target Portal</h1><!-- TODO: remove /admin-console and /api/v1/status --></body></html>"
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "headers": {
+        "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+        "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+        "content-type": "text/plain",
+        "x-powered-by": "PHP/8.1.2-Lab",
+        "x-lab-environment": "URP-Cybersecurity-Sandbox"
+      },
+      "body": "User-agent: *\nDisallow: /admin-console\nDisallow: /backup-db.sql.bak\nDisallow: /api/v1/status\n"
+    },
+    {
+      "path": "/admin-console",
+      "status": 401,
+      "headers": {
+        "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+        "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+        "content-type": "text/html",
+        "x-powered-by": "PHP/8.1.2-Lab",
+        "x-lab-environment": "URP-Cybersecurity-Sandbox"
+      },
+      "body": "<html><body><h2>401 Unauthorized - Basic Realm='LabAdmin'</h2></body></html>"
+    },
+    {
+      "path": "/api/v1/status",
+      "status": 200,
+      "headers": {
+        "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+        "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+        "content-type": "application/json",
+        "x-powered-by": "PHP/8.1.2-Lab",
+        "x-lab-environment": "URP-Cybersecurity-Sandbox"
+      },
+      "body": "{\"service\": \"urp-sec-lab-api\", \"version\": \"2.4.1\", \"debug_mode\": true, \"auth\": \"jwt-hs256\"}"
+    },
+    {
+      "path": "/backup-db.sql.bak",
+      "status": 200,
+      "headers": {
+        "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+        "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+        "content-type": "text/plain",
+        "x-powered-by": "PHP/8.1.2-Lab",
+        "x-lab-environment": "URP-Cybersecurity-Sandbox"
+      },
+      "body": "-- MySQL dump 10.13 (Lab Synthetic Artifact - No real credentials)\n-- Table structure for table `users`"
+    },
+    {
+      "path": "/.env",
+      "status": 404,
+      "headers": {
+        "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+        "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+        "content-type": "text/plain",
+        "x-powered-by": "PHP/8.1.2-Lab",
+        "x-lab-environment": "URP-Cybersecurity-Sandbox"
+      },
+      "body": "404 Not Found"
+    },
+    {
+      "path": "/security.txt",
+      "status": 200,
+      "headers": {
+        "server": "Apache/2.4.49 (Unix) PHP/8.1.2-LabTarget ",
+        "date": "Sun, 29 Nov 2026 11:09:25 GMT",
+        "content-type": "text/plain",
+        "x-powered-by": "PHP/8.1.2-Lab",
+        "x-lab-environment": "URP-Cybersecurity-Sandbox"
+      },
+      "body": "Contact: mailto:soc-lab@internal.local\nPolicy: Authorized-Lab-Only\n"
+    }
+  ]
+}
