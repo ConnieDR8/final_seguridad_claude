@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="191" viewBox="0 0 880 191">
+<rect width="100%" height="100%" fill="#f4f7fb"/>
+<g font-family="sans-serif" fill="#18253c">
+<text x="24" y="32" font-size="24" font-weight="bold">Hallazgos reportados por revisión</text>
+<text x="24" y="56" font-size="13">Conteos de reglas por herramienta o paquete. Las coberturas difieren.</text>
+<text x="24" y="92" font-size="13">Cisco MCP Scanner / YARA · inspect_synthetic_lab</text>
+<rect x="590" y="77" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="92" font-size="13">0</text>
+<text x="24" y="140" font-size="13">Auditor local de skills · auditing-agent-skills-for-adaptive-leakage</text>
+<rect x="590" y="125" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="140" font-size="13">0</text>
+</g></svg>

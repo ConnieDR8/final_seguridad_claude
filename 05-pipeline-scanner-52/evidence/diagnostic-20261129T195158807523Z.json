@@ -1,0 +1,9 @@
+{
+  "kind": "startup_diagnostic",
+  "timestamp": "2026-11-29T19:51:58.807523+00:00",
+  "exit_code": null,
+  "status": "timeout",
+  "stdout": "",
+  "stderr": "Timeout (0:00:08)!\nThread 0x00005194 (most recent call first):\n  File \"C:\\Users\\Connie\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socket.py\", line 295 in accept\n  File \"C:\\Users\\Connie\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socket.py\", line 627 in _fallback_socketpair\n  File \"C:\\Users\\Connie\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\proactor_events.py\", line 786 in _make_self_pipe\n  File \"C:\\Users\\Connie\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\proactor_events.py\", line 639 in __init__\n  File \"C:\\Users\\Connie\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\windows_events.py\", line 316 in __init__\n  File \"C:\\Users\\Connie\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\events.py\", line 734 in new_event_loop\n  File \"C:\\Users\\Connie\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\asyncio\\events.py\", line 837 in new_event_loop\n  File \"C:\\Users\\Connie\\AppData\\Roaming\\uv\\tools\\cisco-ai-mcp-scanner\\Lib\\site-packages\\mcpscanner\\cli.py\", line 2917 in cli_entry_point\n  File \"<string>\", line 1 in <module>\n",
+  "duration_seconds": 15.016
+}

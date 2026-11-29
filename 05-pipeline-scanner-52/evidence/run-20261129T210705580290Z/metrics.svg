@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="383" viewBox="0 0 880 383">
+<rect width="100%" height="100%" fill="#f4f7fb"/>
+<g font-family="sans-serif" fill="#18253c">
+<text x="24" y="32" font-size="24" font-weight="bold">Hallazgos reportados por revisión</text>
+<text x="24" y="56" font-size="13">Conteos de reglas por herramienta o paquete. Las coberturas difieren.</text>
+<text x="24" y="92" font-size="13"><title>Cisco MCP Scanner / YARA · inspect_synthetic_lab</title>Cisco MCP Scanner / YARA · inspect_synthetic_lab</text>
+<rect x="590" y="77" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="92" font-size="13">0</text>
+<text x="24" y="140" font-size="13"><title>Auditor local de skills · auditing-agent-skills-for-adaptive-leakage</title>Auditor local de skills · auditing-agent-skills-for-adaptive-leakage</text>
+<rect x="590" y="125" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="140" font-size="13">0</text>
+<text x="24" y="188" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · clean</title>Externo (declarado): Plan de validación de Proteu… · clean</text>
+<rect x="590" y="173" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="188" font-size="13">Sin resultado</text>
+<text x="24" y="236" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · medium</title>Externo (declarado): Plan de validación de Proteu… · medium</text>
+<rect x="590" y="221" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="236" font-size="13">Sin resultado</text>
+<text x="24" y="284" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · high</title>Externo (declarado): Plan de validación de Proteu… · high</text>
+<rect x="590" y="269" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="284" font-size="13">Sin resultado</text>
+<text x="24" y="332" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · trace</title>Externo (declarado): Plan de validación de Proteu… · trace</text>
+<rect x="590" y="317" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="332" font-size="13">Sin resultado</text>
+</g></svg>

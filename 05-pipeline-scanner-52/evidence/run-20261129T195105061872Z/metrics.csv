@@ -1,0 +1,3 @@
+analyzer,subject,status,findings_count
+Cisco MCP Scanner / YARA,inspect_synthetic_lab,timeout,
+Auditor local de skills,auditing-agent-skills-for-adaptive-leakage,no_indicators,0

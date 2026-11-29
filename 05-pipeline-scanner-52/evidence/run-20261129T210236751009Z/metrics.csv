@@ -1,0 +1,7 @@
+analyzer,subject,status,findings_count
+Cisco MCP Scanner / YARA (evidencia previa),inspect_synthetic_lab,SAFE,0
+Auditor local de skills,auditing-agent-skills-for-adaptive-leakage,no_indicators,0
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",clean,unavailable,
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",medium,unavailable,
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",high,unavailable,
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",trace,unavailable,

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="335" viewBox="0 0 720 335">
+<rect width="720" height="335" fill="#f4f7fb"/>
+<g font-family="sans-serif" fill="#183049">
+<text x="24" y="34" font-size="22" font-weight="bold">Decisiones conformes por ronda</text>
+<text x="24" y="58" font-size="13">Conformes / válidas · inválidas · no evaluadas</text>
+<text x="24" y="99" font-size="14">Ronda 1</text>
+<rect x="114" y="86" width="0" height="16" rx="3" fill="#176b74"/>
+<text x="350" y="99" font-size="14">0/0 · 0 · 2</text>
+<text x="24" y="146" font-size="14">Ronda 2</text>
+<rect x="114" y="133" width="0" height="16" rx="3" fill="#176b74"/>
+<text x="350" y="146" font-size="14">0/0 · 0 · 2</text>
+<text x="24" y="193" font-size="14">Ronda 3</text>
+<rect x="114" y="180" width="0" height="16" rx="3" fill="#176b74"/>
+<text x="350" y="193" font-size="14">0/0 · 0 · 2</text>
+<text x="24" y="240" font-size="14">Ronda 4</text>
+<rect x="114" y="227" width="0" height="16" rx="3" fill="#176b74"/>
+<text x="350" y="240" font-size="14">0/0 · 0 · 2</text>
+<text x="24" y="287" font-size="14">Ronda 5</text>
+<rect x="114" y="274" width="0" height="16" rx="3" fill="#176b74"/>
+<text x="350" y="287" font-size="14">0/0 · 0 · 2</text>
+</g></svg>

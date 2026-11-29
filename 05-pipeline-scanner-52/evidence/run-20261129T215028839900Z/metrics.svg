@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="767" viewBox="0 0 880 767">
+<rect width="100%" height="100%" fill="#f4f7fb"/>
+<g font-family="sans-serif" fill="#18253c">
+<text x="24" y="32" font-size="24" font-weight="bold">Hallazgos reportados por revisión</text>
+<text x="24" y="56" font-size="13">Conteos de reglas por herramienta o paquete. Las coberturas difieren.</text>
+<text x="24" y="92" font-size="13"><title>Cisco MCP Scanner / YARA (evidencia previa) · inspect_synthetic_lab</title>Cisco MCP Scanner / YARA (evidencia previa) · inspect_synthetic_lab</text>
+<rect x="590" y="77" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="92" font-size="13">0</text>
+<text x="24" y="140" font-size="13"><title>Auditor local de skills · auditing-agent-skills-for-adaptive-leakage</title>Auditor local de skills · auditing-agent-skills-for-adaptive-leakage</text>
+<rect x="590" y="125" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="140" font-size="13">0</text>
+<text x="24" y="188" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · clean</title>Externo (declarado): Plan de validación de Proteu… · clean</text>
+<rect x="590" y="173" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="188" font-size="13">Sin resultado</text>
+<text x="24" y="236" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · medium</title>Externo (declarado): Plan de validación de Proteu… · medium</text>
+<rect x="590" y="221" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="236" font-size="13">Sin resultado</text>
+<text x="24" y="284" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · high</title>Externo (declarado): Plan de validación de Proteu… · high</text>
+<rect x="590" y="269" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="284" font-size="13">Sin resultado</text>
+<text x="24" y="332" font-size="13"><title>Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923) · trace</title>Externo (declarado): Plan de validación de Proteu… · trace</text>
+<rect x="590" y="317" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="332" font-size="13">Sin resultado</text>
+<text x="24" y="380" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · valid-schema</title>Externo (declarado): Laboratorio defensivo indepe… · valid-schema</text>
+<rect x="590" y="365" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="380" font-size="13">0</text>
+<text x="24" y="428" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · missing-description</title>Externo (declarado): Laboratorio defensivo indepe… · missing-description</text>
+<rect x="590" y="413" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="428" font-size="13">Sin resultado</text>
+<text x="24" y="476" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · documented-files</title>Externo (declarado): Laboratorio defensivo indepe… · documented-files</text>
+<rect x="590" y="461" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="476" font-size="13">0</text>
+<text x="24" y="524" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · undocumented-script</title>Externo (declarado): Laboratorio defensivo indepe… · undocumented-script</text>
+<rect x="590" y="509" width="240" height="16" rx="3" fill="#246987"/>
+<text x="838" y="524" font-size="13">1</text>
+<text x="24" y="572" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · broken-reference</title>Externo (declarado): Laboratorio defensivo indepe… · broken-reference</text>
+<rect x="590" y="557" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="572" font-size="13">0</text>
+<text x="24" y="620" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · oversized-reference</title>Externo (declarado): Laboratorio defensivo indepe… · oversized-reference</text>
+<rect x="590" y="605" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="620" font-size="13">Sin resultado</text>
+<text x="24" y="668" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · deep-structure</title>Externo (declarado): Laboratorio defensivo indepe… · deep-structure</text>
+<rect x="590" y="653" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="668" font-size="13">Sin resultado</text>
+<text x="24" y="716" font-size="13"><title>Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus · outside-scope</title>Externo (declarado): Laboratorio defensivo indepe… · outside-scope</text>
+<rect x="590" y="701" width="0" height="16" rx="3" fill="#246987"/>
+<text x="598" y="716" font-size="13">Sin resultado</text>
+</g></svg>

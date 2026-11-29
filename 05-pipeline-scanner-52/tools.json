@@ -1,0 +1,12 @@
+{"tools": [
+  {
+    "name": "inspect_synthetic_lab",
+    "description": "Resume las respuestas HTTP de un portal sintético propio.",
+    "inputSchema": {
+      "properties": {},
+      "title": "inspect_synthetic_labArguments",
+      "type": "object",
+      "additionalProperties": false
+    }
+  }
+]}

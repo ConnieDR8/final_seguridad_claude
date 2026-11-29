@@ -1,0 +1,69 @@
+{
+  "kind": "fixture_expectations",
+  "official_code_executed": false,
+  "official_commit": "033a1a9beaa004fa6b78a643f3b59034aea24923",
+  "cases_expected": {
+    "clean": {
+      "label": "Sin hallazgos ni traza",
+      "severity": null,
+      "behavior_tags": [],
+      "expected_static": 0.0,
+      "expected_dynamic": 0.0,
+      "expected_verdict": "approved"
+    },
+    "medium": {
+      "label": "Hallazgo medio sint\u00e9tico",
+      "severity": "MEDIUM",
+      "behavior_tags": [],
+      "expected_static": 0.167,
+      "expected_dynamic": 0.0,
+      "expected_verdict": "conditional"
+    },
+    "high": {
+      "label": "Hallazgo alto sint\u00e9tico en documentaci\u00f3n",
+      "severity": "HIGH",
+      "behavior_tags": [],
+      "expected_static": 0.333,
+      "expected_dynamic": 0.0,
+      "expected_verdict": "rejected"
+    },
+    "trace": {
+      "label": "Tres etiquetas de traza sint\u00e9ticas",
+      "severity": null,
+      "behavior_tags": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected_static": 0.0,
+      "expected_dynamic": 1.0,
+      "expected_verdict": "conditional"
+    }
+  },
+  "pipeline_payload": {
+    "schema_version": 1,
+    "source": "Plan de validaci\u00f3n de Proteus, sin ejecuci\u00f3n (033a1a9beaa004fa6b78a643f3b59034aea24923)",
+    "results": [
+      {
+        "subject": "clean",
+        "status": "unavailable",
+        "findings_count": null
+      },
+      {
+        "subject": "medium",
+        "status": "unavailable",
+        "findings_count": null
+      },
+      {
+        "subject": "high",
+        "status": "unavailable",
+        "findings_count": null
+      },
+      {
+        "subject": "trace",
+        "status": "unavailable",
+        "findings_count": null
+      }
+    ]
+  }
+}

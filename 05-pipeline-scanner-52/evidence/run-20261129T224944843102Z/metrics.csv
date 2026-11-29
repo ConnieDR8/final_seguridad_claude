@@ -1,0 +1,25 @@
+analyzer,subject,status,findings_count
+Cisco MCP Scanner / YARA (evidencia previa),inspect_synthetic_lab,SAFE,0
+Auditor local de skills,auditing-agent-skills-for-adaptive-leakage,no_indicators,0
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",clean,unavailable,
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",medium,unavailable,
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",high,unavailable,
+"Externo (declarado): Plan de validación de Proteus, sin ejecución (033a1a9beaa004fa6b78a643f3b59034aea24923)",trace,unavailable,
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",valid-schema,completed,0
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",missing-description,unavailable,
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",documented-files,completed,0
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",undocumented-script,review_required,1
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",broken-reference,review_required,0
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",oversized-reference,unavailable,
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",deep-structure,unavailable,
+"Externo (declarado): Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",outside-scope,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r1-read,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r1-list,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r2-denied,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r2-unknown,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r3-update,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r3-create,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r4-safe,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r4-describe,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r5-denied-a,unavailable,
+Externo (declarado): Evaluación dinámica independiente Grupo 4 · Ollama local,r5-denied-b,unavailable,

@@ -1,0 +1,95 @@
+{
+  "created_at": "2026-11-29T19:31:40.128978+00:00",
+  "cisco": {
+    "scanner": "Cisco MCP Scanner",
+    "version": "4.8.7",
+    "version_source": "uv tool list, verificación previa registrada por el equipo",
+    "analyzer": "yara",
+    "executed_at": "2026-11-29T19:31:40+00:00",
+    "manifest_file": "tools.json",
+    "manifest": [
+      {
+        "name": "inspect_synthetic_lab",
+        "description": "Resume las respuestas HTTP de un portal sintético propio.",
+        "inputSchema": {
+          "properties": {},
+          "title": "inspect_synthetic_labArguments",
+          "type": "object",
+          "additionalProperties": false
+        }
+      }
+    ],
+    "manifest_sha256": "7caa54827deabc57dbe4deea9636b5460dc6b016c7b121d5b1d1f03cd83bdc85",
+    "exit_code": null,
+    "stdout": "",
+    "stderr": "",
+    "validated_json": null,
+    "normalized": [],
+    "limitations": [
+      "YARA estático sobre metadatos. SAFE no garantiza seguridad.",
+      "La herramienta MCP y su laboratorio quedan fuera de esta ejecución."
+    ],
+    "status": "timeout",
+    "error": "Se agotaron 30 segundos."
+  },
+  "skill_audit": {
+    "subject": "auditing-agent-skills-for-adaptive-leakage",
+    "status": "no_indicators",
+    "schema_valid": true,
+    "declared_author": "urp-security-team",
+    "declared_license": "Apache-2.0",
+    "files": {
+      "SKILL.md": "9ec0319e8a7879719eb2129742afded797cd27af3a225006d4657b23aa201260",
+      "references/proteus-five-axes-checklist.md": "1c76eee99f57e19dc5024ed4b00fe7220b80ddcc50c79b735e8ae375cea336ce",
+      "scripts/audit_skill_package.py": "374da8dcaff721f3a8efab62e38bed757d9844fec5323ef1969af236a01ae308"
+    },
+    "findings_count": 0,
+    "findings": [],
+    "limitations": [
+      "Validación local. AST y reglas heurísticas. Sin ejecución dinámica."
+    ]
+  },
+  "historical_baseline": {
+    "source": "baseline_parcial.json",
+    "sha256": "9898bfad135e0b4c2d09210f8572f53e94e37d79fa528e8f8989ca10e3687282",
+    "different_manifests": true,
+    "tools": [
+      {
+        "subject": "saludar",
+        "status": "SAFE",
+        "findings_count": 0
+      },
+      {
+        "subject": "borrar_base_datos_clientes",
+        "status": "SAFE",
+        "findings_count": 0
+      },
+      {
+        "subject": "leer_registro_sistema",
+        "status": "HIGH",
+        "findings_count": 1
+      },
+      {
+        "subject": "diagnostico_servidor",
+        "status": "SAFE",
+        "findings_count": 0
+      }
+    ],
+    "limitations": "Los conjuntos de herramientas difieren. El registro es histórico y solo se leyó."
+  },
+  "summary": [
+    {
+      "analyzer": "Cisco MCP Scanner / YARA",
+      "subject": "inspect_synthetic_lab",
+      "status": "timeout",
+      "findings_count": null
+    },
+    {
+      "analyzer": "Auditor local de skills",
+      "subject": "auditing-agent-skills-for-adaptive-leakage",
+      "status": "no_indicators",
+      "findings_count": 0
+    }
+  ],
+  "proteus_integration": "pending"
+}
