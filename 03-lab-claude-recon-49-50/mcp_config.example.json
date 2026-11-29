@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "grupo4-laboratorio-http-sintetico": {
+      "command": "C:\\RUTA\\AL\\REPOSITORIO\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-B",
+        "C:\\RUTA\\AL\\REPOSITORIO\\03-lab-claude-recon-49-50\\mcp_server.py"
+      ]
+    }
+  }
+}

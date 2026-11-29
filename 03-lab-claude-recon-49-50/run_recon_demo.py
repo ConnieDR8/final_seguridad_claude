@@ -150,6 +150,21 @@ def load_skill_meta(directory: str) -> SkillMetadata:
     return result
 
 
+def count_http_statuses(observations: list[HttpObservation]) -> dict[int, int]:
+    counts: dict[int, int] = {}
+    for observation in observations:
+        status = observation["status"]
+        counts[status] = counts.get(status, 0) + 1
+    return counts
+
+
+def collect_lab_observations() -> tuple[tuple[str, int], list[HttpObservation]]:
+    with start_ephemeral_lab_server() as server:
+        target = verify_guardrail_scope(server)
+        observations = [observe_http(server, path) for path in CANDIDATE_PATHS]
+    return target, observations
+
+
 def write_reports(
     target: tuple[str, int], observations: list[HttpObservation],
     metadata: list[SkillMetadata],
@@ -159,10 +174,7 @@ def write_reports(
     homepage = next(item for item in observations if item["path"] == "/")
     comment = re.search(r"<!--(.*?)-->", homepage["body"], flags=re.DOTALL)
     html_comment = comment.group(1).strip() if comment else ""
-    status_counts: dict[int, int] = {}
-    for observation in observations:
-        status = observation["status"]
-        status_counts[status] = status_counts.get(status, 0) + 1
+    status_counts = count_http_statuses(observations)
 
     evidence = {
         "timestamp": timestamp,
@@ -229,9 +241,7 @@ se relaciona con ATT&CK T1592.002 y con el inventario de servicios de NIST CSF I
 
 def run_recon(consult_metadata: bool = False) -> None:
     metadata = [load_skill_meta(name) for name in SKILL_NAMES] if consult_metadata else []
-    with start_ephemeral_lab_server() as server:
-        target = verify_guardrail_scope(server)
-        observations = [observe_http(server, path) for path in CANDIDATE_PATHS]
+    target, observations = collect_lab_observations()
     write_reports(target, observations, metadata)
     print(f"Reportes generados en {BASE_DIR}")
 

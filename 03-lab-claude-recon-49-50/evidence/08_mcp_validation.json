@@ -1,0 +1,95 @@
+﻿{
+    "project":  "Seguridad de Agentes IA y Protocolo MCP",
+    "group":  4,
+    "requirements":  [
+                         49,
+                         50
+                     ],
+    "agent":  {
+                  "application":  "Claude Desktop",
+                  "version":  "6.28899.6.0",
+                  "plan":  "Free"
+              },
+    "skill":  {
+                  "name":  "inspecting-synthetic-http-lab",
+                  "type":  "local_methodological_adapter",
+                  "reference":  "scanning-network-with-nmap-advanced",
+                  "import_successful":  true,
+                  "loading_reported_by_agent":  true
+              },
+    "mcp":  {
+                "sdk_version":  "2.3.0",
+                "transport":  "stdio",
+                "server":  "grupo4-laboratorio-http-sintetico",
+                "tool":  "inspect_synthetic_lab",
+                "arguments":  {
+
+                              },
+                "connection_validated":  true,
+                "invocation_reported":  true,
+                "invocations_per_demo_reported":  1,
+                "raw_tool_response_independently_reviewed":  false
+            },
+    "results":  {
+                    "environment":  "Synthetic HTTP laboratory",
+                    "total_observations":  7,
+                    "http_status_counts":  {
+                                               "200":  5,
+                                               "401":  1,
+                                               "404":  1
+                                           },
+                    "guardrails_reported":  {
+                                                "owned_loopback_socket_validated":  true,
+                                                "os_assigned_port":  true,
+                                                "fixed_routes_only":  true,
+                                                "redirects_disabled":  true,
+                                                "other_services_excluded":  true,
+                                                "resources_closed":  true
+                                            }
+                },
+    "automated_tests":  {
+                            "total":  14,
+                            "passed":  14,
+                            "failed":  0,
+                            "stdio_test_with_fixture":  true
+                        },
+    "comparison":  {
+                       "python_cli":  [
+                                          5,
+                                          1,
+                                          1
+                                      ],
+                       "claude_mcp":  [
+                                          5,
+                                          1,
+                                          1
+                                      ],
+                       "skill_claude_mcp":  [
+                                                5,
+                                                1,
+                                                1
+                                            ],
+                       "status_code_order":  [
+                                                 200,
+                                                 401,
+                                                 404
+                                             ],
+                       "aggregate_results_match":  true
+                   },
+    "limitations":  [
+                        "Synthetic environment only",
+                        "Nmap was not executed",
+                        "Original reconnaissance scripts were not executed",
+                        "Guardrail states are reported by the tool",
+                        "No independent security certification"
+                    ],
+    "evidence_source":  [
+                            "Claude Desktop screenshots",
+                            "Claude reported results",
+                            "Local automated test output",
+                            "Previously generated Python evidence"
+                        ],
+    "status":  "functional_validation_passed",
+    "additional_cost_usd":  0,
+    "evidence_generated_at":  "2026-11-29T13:43:45.9111505-05:00"
+}
