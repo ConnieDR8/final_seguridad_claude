@@ -1,8 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-Punto 49: Verificacion del Agente configurado con Cybersecurity Skills
-Lista las skills instaladas en .claude/skills y .agents/skills, verifica su frontmatter
-y comprueba los guardrails definidos en CLAUDE.md.
+Punto 49: Verificacion local de Cybersecurity Skills.
+Lista las skills disponibles en .claude/skills, lee sus metadatos
+y comprueba la existencia del archivo CLAUDE.md.
+No verifica su activacion efectiva en Claude Desktop.
 """
 import pathlib
 import yaml
@@ -27,7 +28,8 @@ def main():
         att = ", ".join(str(x) for x in meta.get("mitre_attack", []))
         print(f"{i:<3} {meta.get('name', smd.parent.name):<45} {meta.get('subdomain', ''):<24} {att}")
     print("-" * 95)
-    print(f"[OK] Total skills activas y listas para invocacion por el agente: {len(skills)}")
+    print(f"[OK] Total skills encontradas localmente: {len(skills)}")
+    print("[INFO] Activacion en Claude Desktop pendiente de validacion.")
 
 if __name__ == "__main__":
     main()

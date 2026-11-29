@@ -1,0 +1,43 @@
+﻿{
+    "project":  "Seguridad de Agentes IA y Protocolo MCP",
+    "group":  4,
+    "requirement":  49,
+    "skill":  {
+                  "name":  "analyzing-web-server-logs-for-intrusion",
+                  "version":  "1.0",
+                  "author":  "mahipal",
+                  "license":  "Apache-2.0",
+                  "repository":  "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+                  "source_path":  "skills/analyzing-web-server-logs-for-intrusion/SKILL.md",
+                  "local_path":  "03-lab-claude-recon-49-50/.claude/skills/analyzing-web-server-logs-for-intrusion/SKILL.md",
+                  "sha256":  "C38E659C6294024622A52A0D6C5170742C636690BF1DE42F26B0E479C0215CA6",
+                  "upstream_commit":  null,
+                  "upstream_integrity_verified":  false
+              },
+    "agent":  {
+                  "provider":  "Anthropic",
+                  "application":  "Claude Desktop",
+                  "plan":  "Free",
+                  "import_format":  "SKILL.md",
+                  "import_successful":  true,
+                  "skill_usage_reported":  true,
+                  "python_script_executed":  false
+              },
+    "validation":  {
+                       "status":  "passed_basic_validation",
+                       "environment":  "Authorized academic lab",
+                       "data_type":  "Synthetic web server logs",
+                       "records_analyzed":  4,
+                       "confirmed_intrusions":  0,
+                       "low_severity_observations":  1,
+                       "external_connections_requested":  false,
+                       "automatic_reconnaissance_validated":  false,
+                       "mcp_integration_validated":  false,
+                       "additional_cost_usd":  0
+                   },
+    "frameworks":  [
+                       "MITRE ATT\u0026CK",
+                       "NIST CSF 2.0"
+                   ],
+    "evidence_generated_at":  "2026-11-29T05:09:27.8408403-05:00"
+}

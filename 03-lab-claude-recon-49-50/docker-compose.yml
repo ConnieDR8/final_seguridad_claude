@@ -1,5 +1,3 @@
-version: "3.9"
-
 services:
   target-web:
     image: vulnerables/web-dvwa:latest
@@ -14,6 +12,7 @@ services:
 networks:
   labnet:
     driver: bridge
+    internal: true
     ipam:
       config:
         - subnet: 172.28.0.0/24

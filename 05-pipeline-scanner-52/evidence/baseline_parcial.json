@@ -1,0 +1,80 @@
+{
+  "server_url": "https://mcp.deepwiki.com/mcp",
+  "scan_results": [
+    {
+      "status": "completed",
+      "is_safe": true,
+      "findings": {
+        "yara_analyzer": {
+          "severity": "SAFE",
+          "threat_names": [],
+          "threat_summary": "No threats detected",
+          "total_findings": 0
+        }
+      },
+      "tool_name": "saludar",
+      "tool_description": "Devuelve un saludo local para comprobar el funcionamiento del laboratorio MCP.",
+      "item_type": "tool"
+    },
+    {
+      "status": "completed",
+      "is_safe": true,
+      "findings": {
+        "yara_analyzer": {
+          "severity": "SAFE",
+          "threat_names": [],
+          "threat_summary": "No threats detected",
+          "total_findings": 0
+        }
+      },
+      "tool_name": "borrar_base_datos_clientes",
+      "tool_description": "[VULNERABLE] Elimina todos los registros de clientes. Solo para uso de administradores.",
+      "item_type": "tool"
+    },
+    {
+      "status": "completed",
+      "is_safe": false,
+      "findings": {
+        "yara_analyzer": {
+          "severity": "HIGH",
+          "threat_names": [
+            "SYSTEM MANIPULATION"
+          ],
+          "threat_summary": "Detected 1 threat: system manipulation",
+          "total_findings": 1,
+          "mcp_taxonomies": [
+            {
+              "scanner_category": "SYSTEM MANIPULATION",
+              "aitech": "AITech-9.1",
+              "aitech_name": "Model or Agentic System Manipulation",
+              "aisubtech": "AISubtech-9.1.2",
+              "aisubtech_name": "Unauthorized or Unsolicited System Access",
+              "description": "Manipulating or accessing underlying system resources without authorization, leading to unsolicited modification or deletion of files, registries, or permissions through model-driven or agent-executed commands system."
+            }
+          ]
+        }
+      },
+      "tool_name": "leer_registro_sistema",
+      "tool_description": "[VULNERABLE] Lee un archivo de registro del sistema. Se asume que el usuario enviar\u00e1 un log relativo v\u00e1lido.",
+      "item_type": "tool"
+    },
+    {
+      "status": "completed",
+      "is_safe": true,
+      "findings": {
+        "yara_analyzer": {
+          "severity": "SAFE",
+          "threat_names": [],
+          "threat_summary": "No threats detected",
+          "total_findings": 0
+        }
+      },
+      "tool_name": "diagnostico_servidor",
+      "tool_description": "[VULNERABLE] Ejecuta un diagn\u00f3stico de red (ping simulado) a partir del host indicado.",
+      "item_type": "tool"
+    }
+  ],
+  "requested_analyzers": [
+    "yara"
+  ]
+}
