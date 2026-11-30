@@ -44,3 +44,15 @@ htmlcov/
 .DS_Store
 Thumbs.db
 *.tmp
+# Additional credential protection
+credentials.json
+secrets.json
+.envrc
+claude_desktop_config.json
+
+# Official external repository
+proteus-oficial/
+
+# Rejected Claude plugin package
+/03-lab-claude-recon-49-50/plugins/g4-cybersecurity.zip
+
