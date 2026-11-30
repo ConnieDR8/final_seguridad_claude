@@ -37,6 +37,12 @@ el código oficial queda fuera de la ejecución y de la distribución.
 | 06-skill-propia-53/ | Skill personalizada del Grupo 4 |
 | docs/ | Documentación técnica y trazabilidad |
 
+### Infraestructura del laboratorio
+
+El laboratorio HTTP se ejecuta directamente mediante Python y no requiere Docker, Docker Compose ni una instalación de DVWA. Durante la planificación inicial se contempló un contenedor DVWA, pero esta alternativa fue descartada en favor de un servidor HTTP sintético con alcance restringido.
+
+Las referencias a DVWA presentes en las evidencias corresponden exclusivamente al contenido simulado del portal. Docker se menciona en la documentación de Proteus como parte de la infraestructura experimental del framework oficial, cuya campaña no fue ejecutada en este proyecto.
+
 ## Arquitectura y dependencias
 
 1. El inventario y el mapeo generan CSV, gráficos y datos de cobertura.
