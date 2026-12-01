@@ -60,7 +60,7 @@ una discrepancia observada a `review_required` con conteo 1 por caso.
 Un caso conforme tiene conteo 0. Los casos inválidos o no evaluados quedan
 `unavailable` y con conteo nulo. El detalle conserva ambas categorías.
 
-El pipeline recibe la exportación dinámica como fuente separada del
+El consolidador histórico recibía la exportación dinámica como fuente separada del
 [laboratorio estático](laboratorio-defensivo-independiente.md), vuelve a
 ejecutar su auditor local y reutiliza la corrida real de Cisco guardada.
 Conserva el plan oficial como expectativas sin ejecución y el campo
@@ -82,14 +82,12 @@ if (-not (Test-Path -LiteralPath $dynamicExport -PathType Leaf)) { throw 'Falta 
 $report = Get-Content -Raw -Encoding UTF8 (Join-Path $dynamicDir 'report.json') | ConvertFrom-Json
 $report.metrics
 $report.rounds | Format-Table
-& ./.venv/Scripts/python.exe -B ./05-pipeline-scanner-52/pipeline.py --external-report ./04-proteus-51/evidence/01_plan_validacion_defensiva.json --external-report ./04-proteus-51/evidence/defensive-20261129T215028234880Z/external-v1.json --external-report $dynamicExport --cisco-evidence ./05-pipeline-scanner-52/evidence/run-20261129T210705580290Z/report.json
 ```
 
 El código 0 del laboratorio requiere que los diez casos cumplan la
 política. El 1 puede acompañar un informe válido con discrepancias,
 respuestas inválidas o casos sin evaluar. Consultar los conteos antes de
-interpretar el estado de publicación. El pipeline crea su propio
-directorio nuevo y mantiene intactas las evidencias anteriores.
+interpretar el estado de publicación. El flujo vigente puede ejecutar este benchmark con `--full-evaluation`. [Guía](admision-mcp.md)
 Las pruebas automatizadas se reproducen con los comandos del
 [README](../README.md#reproducción-local).
 

@@ -28,11 +28,23 @@ class MCPServerTests(PipeOnlyAsyncTestCase):
         self.assertIs(schema["additionalProperties"], False)
 
     async def test_rejects_arguments_before_observation(self) -> None:
-        with patch.object(mcp_server, "collect_lab_observations") as collect:
+        with (patch.object(mcp_server, "collect_lab_observations") as collect,
+              patch.object(mcp_server, "admission_permits") as gate):
             for key in ("destination", "ip", "url", "port", "path", "file", "command", "other"):
                 with self.subTest(key=key), self.assertRaisesRegex(ToolError, "objeto vacío"):
                     await self.server.call_tool("inspect_synthetic_lab", {key: "no autorizado"})
             collect.assert_not_called()
+            gate.assert_not_called()
+
+    async def test_admission_denial_precedes_http_engine(self) -> None:
+        with (
+            patch.object(mcp_server, "admission_permits", return_value=False) as gate,
+            patch.object(mcp_server, "collect_lab_observations") as collect,
+            self.assertRaisesRegex(ToolError, "se requiere una admisión vigente"),
+        ):
+            await self.server.call_tool("inspect_synthetic_lab", {})
+        gate.assert_called_once_with(mcp_server.describe_tool(mcp_server.make_tool()))
+        collect.assert_not_called()
 
     async def test_structured_result_has_no_raw_data_and_writes_no_evidence(self) -> None:
         raw = [
@@ -41,6 +53,7 @@ class MCPServerTests(PipeOnlyAsyncTestCase):
             {"path": "/ruta-privada", "status": 401, "headers": {}, "body": "dato-privado"},
         ]
         with (
+            patch.object(mcp_server, "admission_permits", return_value=True),
             patch.object(mcp_server, "collect_lab_observations", return_value=(("127.0.0.1", 49231), raw)),
             patch.object(run_recon_demo, "write_reports") as reports,
             patch.object(run_recon_demo, "load_skill_meta") as metadata,
@@ -66,6 +79,7 @@ class MCPServerTests(PipeOnlyAsyncTestCase):
 
     async def test_error_hides_exception_details(self) -> None:
         with (
+            patch.object(mcp_server, "admission_permits", return_value=True),
             patch.object(mcp_server, "collect_lab_observations", side_effect=OSError("dato-privado")),
             self.assertLogs(mcp_server.LOGGER, level="ERROR") as diagnostics,
             self.assertRaises(ToolError) as raised,

@@ -2,6 +2,7 @@
 
 import logging
 import sys
+from pathlib import Path
 from typing import Any, TypedDict
 
 from mcp.server import MCPServer
@@ -61,19 +62,47 @@ def inspect_synthetic_lab() -> LabSummary:
 
 
 class SyntheticLabServer(MCPServer):
+    def __init__(self, tool: Tool) -> None:
+        super().__init__(name=SERVER_NAME, tools=[tool], log_level="WARNING")
+        self.tool_definition = describe_tool(tool)
+
     async def call_tool(
         self, name: str, arguments: dict[str, Any], context: Context | None = None,
     ) -> CallToolResult | InputRequiredResult:
         # El modelo de argumentos del SDK 2.3.0 ignora campos extra por defecto.
-        if name == inspect_synthetic_lab.__name__ and arguments:
-            raise ToolError("inspect_synthetic_lab solo acepta un objeto vacío.")
+        if name == inspect_synthetic_lab.__name__:
+            if arguments != {}:
+                raise ToolError("inspect_synthetic_lab solo acepta un objeto vacío.")
+            if not admission_permits(self.tool_definition):
+                raise ToolError("Acceso denegado: se requiere una admisión vigente para inspect_synthetic_lab.")
         return await super().call_tool(name, arguments, context)
 
 
-def create_server() -> MCPServer:
+def make_tool() -> Tool:
     tool = Tool.from_function(inspect_synthetic_lab, structured_output=True)
     tool.parameters["additionalProperties"] = False
-    return SyntheticLabServer(name=SERVER_NAME, tools=[tool], log_level="WARNING")
+    return tool
+
+
+def describe_tool(tool: Tool) -> dict[str, Any]:
+    return {"name": tool.name, "description": tool.description, "inputSchema": tool.parameters}
+
+
+def admission_permits(tool: dict[str, Any]) -> bool:
+    component = str(Path(__file__).absolute().parent.parent / "05-pipeline-scanner-52")
+    if component not in sys.path:
+        sys.path.insert(0, component)
+    try:
+        from admission_store import check_access
+
+        return check_access(tool)
+    except Exception as error:
+        LOGGER.error("Error al comprobar la admisión MCP (%s).", type(error).__name__)
+        return False
+
+
+def create_server() -> MCPServer:
+    return SyntheticLabServer(make_tool())
 
 
 def main() -> None:

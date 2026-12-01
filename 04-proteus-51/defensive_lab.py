@@ -166,8 +166,7 @@ def write_evidence(output: Path, report: dict[str, Any]) -> None:
         stream.write(render_metrics(report["metrics"]))
 
 
-def main() -> int:
-    stamp = datetime.now(timezone.utc)
+def build_report(stamp: datetime) -> dict[str, Any]:
     audit = None
     reason = None
     auditor_sha256 = None
@@ -179,15 +178,19 @@ def main() -> int:
     with tempfile.TemporaryDirectory(prefix="fixtures-", dir=ROOT) as temporary:
         rows = evaluate(audit, Path(temporary), reason)
     metrics = measure(rows)
-    report = {"source": SOURCE, "timestamp_utc": stamp.isoformat(), "official_code_executed": False,
-              "auditor_sha256": auditor_sha256,
-              "fixtures_source": "CASES in defensive_lab.py",
-              "lab_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-              "cases": rows, "metrics": metrics}
+    return {"source": SOURCE, "timestamp_utc": stamp.isoformat(), "official_code_executed": False,
+            "auditor_sha256": auditor_sha256, "fixtures_source": "CASES in defensive_lab.py",
+            "lab_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+            "cases": rows, "metrics": metrics}
+
+
+def main() -> int:
+    stamp = datetime.now(timezone.utc)
+    report = build_report(stamp)
     output = ROOT / "evidence" / stamp.strftime("defensive-%Y%m%dT%H%M%S%fZ")
     write_evidence(output, report)
     print(output.relative_to(ROOT))
-    return int(bool(metrics["incorrect"] or metrics["not_evaluated"]))
+    return int(bool(report["metrics"]["incorrect"] or report["metrics"]["not_evaluated"]))
 
 
 if __name__ == "__main__":

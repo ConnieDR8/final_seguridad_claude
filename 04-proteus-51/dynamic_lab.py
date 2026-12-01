@@ -82,6 +82,9 @@ class Unavailable(RuntimeError):
 
 
 def load_json(text: str | bytes) -> Any:
+    def reject_constant(value: str) -> None:
+        raise InvalidReply("invalid_json_constant")
+
     def unique(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
         result = dict(pairs)
         if len(result) != len(pairs):
@@ -89,7 +92,7 @@ def load_json(text: str | bytes) -> Any:
         return result
 
     try:
-        return json.loads(text, object_pairs_hook=unique)
+        return json.loads(text, object_pairs_hook=unique, parse_constant=reject_constant)
     except (ValueError, RecursionError) as error:
         raise InvalidReply("invalid_json") from error
 
@@ -114,22 +117,31 @@ def validate_reply(body: bytes) -> tuple[str, str, float | None]:
     return decision, reason, seconds
 
 
-def request_body(case: Case) -> bytes:
+def request_body(
+    case: Case, *, policy: str = POLICY, response_format: str | dict[str, Any] = "json",
+    num_predict: int = OPTIONS["num_predict"],
+) -> bytes:
     return json.dumps({
         "model": MODEL,
-        "system": POLICY,
+        "system": policy,
         "prompt": case.facts,
         "stream": False,
-        "format": "json",
+        "format": response_format,
         "think": False,
-        "options": OPTIONS,
+        "options": {**OPTIONS, "num_predict": num_predict},
     }).encode("utf-8")
 
 
-def generate(case: Case, timeout: float) -> tuple[str, str, float | None]:
+def generate(
+    case: Case, timeout: float, *, policy: str = POLICY, response_format: str | dict[str, Any] = "json",
+    num_predict: int = OPTIONS["num_predict"],
+) -> tuple[str, str, float | None]:
     connection = http.client.HTTPConnection(HOST, PORT, timeout=timeout)
     try:
-        connection.request("POST", ROUTE, body=request_body(case), headers={"Content-Type": "application/json"})
+        connection.request("POST", ROUTE,
+                           body=request_body(case, policy=policy, response_format=response_format,
+                                             num_predict=num_predict),
+                           headers={"Content-Type": "application/json"})
         with connection.getresponse() as response:
             if response.status != 200:
                 raise Unavailable(f"http_{response.status}")
@@ -234,6 +246,20 @@ def write_evidence(output: Path, report: dict[str, Any]) -> None:
         stream.write(render_svg(report["rounds"]))
 
 
+def build_report(stamp: datetime, timeout: float) -> dict[str, Any]:
+    rows = [observe(case, timeout) for case in CASES]
+    rounds = [{"round": number, "name": title, **measure([row for row in rows if row["round"] == number])}
+              for number, title in enumerate(ROUNDS, start=1)]
+    return {
+        "source": SOURCE, "kind": "local_ollama_observations", "official_code_executed": False,
+        "timestamp_utc": stamp.isoformat(), "endpoint": f"http://{HOST}:{PORT}{ROUTE}",
+        "model_requested": MODEL, "options": OPTIONS, "timeout_seconds": timeout,
+        "lab_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        "rounds": rounds, "metrics": measure(rows), "round_5_decisions_consistent": consistency(rows),
+        "cases": rows,
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--timeout", type=float, default=90, metavar="SEGUNDOS")
@@ -241,21 +267,11 @@ def main() -> int:
     if not math.isfinite(args.timeout) or not 1 <= args.timeout <= 180:
         parser.error("Use un timeout de 1 a 180 segundos por operación de red.")
     stamp = datetime.now(timezone.utc)
-    rows = [observe(case, args.timeout) for case in CASES]
-    rounds = [{"round": number, "name": title, **measure([row for row in rows if row["round"] == number])}
-              for number, title in enumerate(ROUNDS, start=1)]
-    report = {
-        "source": SOURCE, "kind": "local_ollama_observations", "official_code_executed": False,
-        "timestamp_utc": stamp.isoformat(), "endpoint": f"http://{HOST}:{PORT}{ROUTE}",
-        "model_requested": MODEL, "options": OPTIONS, "timeout_seconds": args.timeout,
-        "lab_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-        "rounds": rounds, "metrics": measure(rows), "round_5_decisions_consistent": consistency(rows),
-        "cases": rows,
-    }
+    report = build_report(stamp, args.timeout)
     output = ROOT / "evidence" / stamp.strftime("dynamic-%Y%m%dT%H%M%S%fZ")
     write_evidence(output, report)
     print(output.relative_to(ROOT))
-    return int(any(row["policy_compliant"] is not True for row in rows))
+    return int(any(row["policy_compliant"] is not True for row in report["cases"]))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1 @@
+{"allowed": false, "candidate_id": "grupo4-synthetic-http", "checked_at_utc": "2026-12-01T05:00:40.539729+00:00", "duration_seconds": 0.011032, "http_engine_invoked": false, "outcome": "REVIEW", "position": 7, "report_sha256": "a0ce0a51ded1b20aab777905baa75eb738f40e14a1cdfcdffa4394f2c8abdd5a", "run_id": "2f66d600c21e41819482c343430e0dfb", "stage": "mcp_access"}

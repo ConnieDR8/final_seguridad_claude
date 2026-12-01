@@ -117,16 +117,7 @@ archivos previos se preservan.
   producen resultados con mocks ni se incluyen fuentes de Proteus en el
   repositorio del equipo.
 
-El campo `pipeline_payload` se puede pasar como objeto a
-`external_rows(payload)` del componente 05. Incluye `schema_version: 1`,
-`source` y registros con `subject`, `status` y `findings_count`. El plan
-usa `unavailable` y `null`. Un caso ejecutado usa `completed` o
-`review_required` según los criterios del arnés. Su conteo representa
-hallazgos de entrada del fixture. La CLI acepta el plan completo con
-`--external-report` y conserva su procedencia y SHA-256. Exige que cada caso
-del plan siga indisponible y con conteo nulo. La importación del plan se
-verificó en el cierre. La ejecución e importación de observaciones oficiales
-siguen pendientes. [Informe integrado](../05-pipeline-scanner-52/evidence/run-20261129T210236751009Z/report.json)
+El campo `pipeline_payload` conserva el formato histórico del plan: `schema_version: 1`, `source` y resultados de casos. En el plan, `unavailable` y `null` indican resultados sin ejecutar. La admisión vigente se basa en sus propias evaluaciones locales. [Informe de consolidación histórico](../05-pipeline-scanner-52/evidence/run-20261129T210236751009Z/report.json)
 
 ## Ética, autorización y propiedad intelectual
 

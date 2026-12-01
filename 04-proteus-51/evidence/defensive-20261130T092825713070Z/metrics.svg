@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="290" viewBox="0 0 680 290">
+<rect width="680" height="290" fill="#f4f7fb"/>
+<g font-family="sans-serif" fill="#183049">
+<text x="24" y="36" font-size="21" font-weight="bold">Laboratorio defensivo · Grupo 4</text>
+<text x="24" y="61" font-size="13">Bloqueados es un subconjunto de los casos observados.</text>
+<text x="24" y="105" font-size="15">Correctos</text>
+<rect x="224" y="91" width="280" height="17" rx="3" fill="#176b74"/>
+<text x="515" y="105" font-size="15">7</text>
+<text x="24" y="152" font-size="15">Incorrectos</text>
+<rect x="224" y="138" width="40" height="17" rx="3" fill="#176b74"/>
+<text x="275" y="152" font-size="15">1</text>
+<text x="24" y="199" font-size="15">No evaluados</text>
+<rect x="224" y="185" width="0" height="17" rx="3" fill="#176b74"/>
+<text x="235" y="199" font-size="15">0</text>
+<text x="24" y="246" font-size="15">Bloqueados observados</text>
+<rect x="224" y="232" width="160" height="17" rx="3" fill="#176b74"/>
+<text x="395" y="246" font-size="15">4</text>
+</g></svg>

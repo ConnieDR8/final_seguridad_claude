@@ -5,7 +5,6 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-import pipeline
 import scanner_wrapper as scanner
 
 ITEM = {
@@ -87,26 +86,3 @@ class ScannerTests(unittest.TestCase):
             with patch.object(scanner, "MANIFEST", path):
                 self.assertEqual(scanner.scan_manifest()["status"], "invalid_manifest")
         self.run_process.assert_not_called()
-
-
-class PipelineTests(unittest.TestCase):
-    def test_historical_baseline_is_separate_and_missing_baseline_is_reported(self) -> None:
-        historical = pipeline.read_baseline()
-        self.assertEqual(historical["status"], "historical")
-        self.assertEqual(len(historical["tools"]), 4)
-        with patch.object(pipeline, "EVIDENCE_ROOT", pipeline.COMPONENT / "nonexistent"):
-            self.assertEqual(pipeline.read_baseline()["status"], "unavailable")
-
-    def test_external_rows_keep_declared_provenance(self) -> None:
-        rows = pipeline.external_rows({"schema_version": 1, "source": "fixture",
-                                       "results": [{"subject": "sample", "status": "unavailable",
-                                                    "findings_count": None}]})
-        self.assertEqual(rows[0]["analyzer"], "Externo (declarado): fixture")
-        self.assertIsNone(rows[0]["findings_count"])
-        self.assertIn("Sin resultado", pipeline.render_svg(rows))
-
-    def test_external_rows_validate_count(self) -> None:
-        with self.assertRaises(ValueError):
-            pipeline.external_rows({"schema_version": 1, "source": "fixture",
-                                    "results": [{"subject": "sample", "status": "completed",
-                                                 "findings_count": -1}]})

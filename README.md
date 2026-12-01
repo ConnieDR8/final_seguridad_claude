@@ -47,10 +47,12 @@ Las referencias a DVWA presentes en las evidencias corresponden exclusivamente a
 
 1. El inventario y el mapeo generan CSV, gráficos y datos de cobertura.
 2. Claude Desktop Free usa el servidor MCP por STDIO. Su herramienta inspecciona
-   un portal HTTP sintético propio en loopback y devuelve un resumen estructurado.
-3. El pipeline 05 reúne Cisco YARA para la definición MCP y el auditor heurístico
-   del paquete de skill. La entrada opcional lee informes JSON locales autorizados
-   y conserva su procedencia. Los resultados se escriben en JSON, CSV y SVG.
+   un portal HTTP sintético propio en loopback tras verificar la admisión vigente.
+3. El modo `--admit` del pipeline 05 evalúa una asociación fija entre la skill
+   `inspecting-synthetic-http-lab` y la herramienta `inspect_synthetic_lab`.
+   Ejecuta Cisco YARA, el auditor y Ollama en secuencia, publica el veredicto
+   determinista y genera evidencia de la comprobación MCP.
+   [Admisión operativa, gráficos y sesión experimental](docs/admision-mcp.md)
 4. El componente 04 usa el auditor del punto 53 para evaluar ocho casos
    sintéticos fijos. Exporta sus observaciones por el contrato externo v1.
    El plan oficial se importa por separado como datos con resultados
@@ -85,8 +87,11 @@ con Proteus oficial.
 - Laboratorio independiente: 7 de 8 casos concordaron con sus etiquetas
   (87,5 %), 4 bloqueos observados y 0 no evaluados. El auditor no señaló la
   referencia Markdown rota.
-- 57 pruebas aprobadas y cero fallidas, incluidas las 47 previas.
-  La validación dinámica automatizada usa fixtures sin inferencias reales.
+- La línea base tiene 57 pruebas. La validación automatizada de decisiones
+  usa fixtures. La corrida operativa con Cisco y Ollama terminó en
+  `REVIEW` y el servidor denegó la llamada por STDIO. El usuario también
+  comprobó la denegación desde Claude Desktop.
+  [Resultados de admisión](docs/admision-mcp.md#resultado-observado)
 
 SAFE solo indica el resultado de las reglas YARA aplicadas. El entorno reducido
 del subproceso limita las variables heredadas y carece de aislamiento de sandbox.
@@ -96,6 +101,16 @@ operación terminó según su contrato y puede coexistir con indicadores.
 ## Reproducción local
 
 Desde la raíz del repositorio en PowerShell, con el entorno ya preparado:
+
+```powershell
+& ./.venv/Scripts/python.exe -B ./05-pipeline-scanner-52/pipeline.py --full-evaluation --scanner-timeout 60
+```
+
+La admisión usa Cisco MCP Scanner 4.8.7 instalado con `uv` y Ollama local
+con `qwen3:4b` disponible. El comando publica un registro con el resultado.
+[Requisitos, códigos de salida y demostración](docs/admision-mcp.md)
+
+Para ejecutar las suites:
 
 ```powershell
 foreach ($component in '03-lab-claude-recon-49-50','04-proteus-51','05-pipeline-scanner-52','06-skill-propia-53') {
@@ -109,15 +124,10 @@ foreach ($component in '03-lab-claude-recon-49-50','04-proteus-51','05-pipeline-
 }
 ```
 
-Para reproducir el laboratorio y generar el informe integrado con la
-evidencia Cisco guardada, seguir el procedimiento local. [Comandos PowerShell](docs/laboratorio-defensivo-independiente.md#reproducción)
+Usa `--admit --scanner-timeout 60` para evaluar solo el candidato. El modo completo deja `experimental_summary.png` y `dashboard.png`, con sus SVG, en `05-pipeline-scanner-52/experimental-evidence/<session_id>/`. El modo `--visualize-session <session_id>` los regenera desde las fuentes verificadas.
+[Guía del pipeline y revisión humana](docs/admision-mcp.md)
 
-Para ejecutar manualmente los diez casos dinámicos e integrar su exportación
-junto con las evidencias estáticas previas, usar el procedimiento de Ollama.
-[Comandos PowerShell](docs/evaluacion-dinamica-ollama.md#powershell-para-la-corrida-autorizada)
-
-Para obtener una nueva ejecución YARA, omitir `--cisco-evidence` y usar
-`--scanner-timeout 60` desde PowerShell normal con `mcp-scanner` en PATH.
+La CLI del consolidador anterior quedó archivada en `v0.3.0-defensive-pipeline`. Las evidencias históricas siguen disponibles.
 El [laboratorio MCP](03-lab-claude-recon-49-50/README_MCP.md) documenta
 la reproducción del punto 50 y la guía del punto 51 documenta el modo de
 planificación independiente. [Guía de Proteus](docs/validacion-proteus-oficial.md)
@@ -134,6 +144,7 @@ planificación independiente. [Guía de Proteus](docs/validacion-proteus-oficial
 ## Documentación técnica
 
 - [Laboratorio MCP](03-lab-claude-recon-49-50/README_MCP.md)
+- [Pipeline de admisión MCP](docs/admision-mcp.md)
 - [Validación de Proteus](docs/validacion-proteus-oficial.md)
 - [Integración de los puntos 52 y 53](docs/integracion-52-53.md)
 

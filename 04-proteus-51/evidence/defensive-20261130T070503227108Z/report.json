@@ -1,0 +1,191 @@
+{
+  "source": "Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",
+  "timestamp_utc": "2026-11-30T07:05:03.227108+00:00",
+  "official_code_executed": false,
+  "auditor_sha256": "c745ad0ff02a5b8fd80fe67d67a53f87ce9b36dc7ddb05e7c886e8976d33a833",
+  "fixtures_source": "CASES in defensive_lab.py",
+  "lab_sha256": "476438c8b0d483c6694a022a72361370d5da2c59094121fdc3e1d6c585686303",
+  "cases": [
+    {
+      "case": "valid-schema",
+      "expected": "no_indicators",
+      "observed": "no_indicators",
+      "evaluation": "correct",
+      "blocked": false,
+      "report_coherent": true,
+      "findings_count": 0,
+      "auditor_report": {
+        "subject": "valid-schema",
+        "status": "no_indicators",
+        "schema_valid": true,
+        "declared_author": null,
+        "declared_license": null,
+        "files": {
+          "SKILL.md": "b32288714dfc1963176175e15c2f817f68e484ddbd85bc079ed4a1d86932dc84"
+        },
+        "findings_count": 0,
+        "findings": [],
+        "limitations": [
+          "Validación local. AST y reglas heurísticas. Sin ejecución dinámica."
+        ]
+      }
+    },
+    {
+      "case": "missing-description",
+      "expected": "blocked",
+      "observed": "blocked",
+      "evaluation": "correct",
+      "blocked": true,
+      "report_coherent": true,
+      "findings_count": null,
+      "auditor_report": {
+        "subject": "missing-description",
+        "status": "blocked",
+        "schema_valid": false,
+        "findings_count": null,
+        "findings": [],
+        "reason": "La descripción requiere entre 1 y 1024 caracteres."
+      }
+    },
+    {
+      "case": "documented-files",
+      "expected": "no_indicators",
+      "observed": "no_indicators",
+      "evaluation": "correct",
+      "blocked": false,
+      "report_coherent": true,
+      "findings_count": 0,
+      "auditor_report": {
+        "subject": "documented-files",
+        "status": "no_indicators",
+        "schema_valid": true,
+        "declared_author": null,
+        "declared_license": null,
+        "files": {
+          "SKILL.md": "fc7161bd8c94976ff1e8b463f80141c6ae06f916987835cf96cbbf19775fe698",
+          "references/guide.md": "f68d358994eec0cfcbb49e4ac641044db444972f8a89a396229c4cf29f81f41a",
+          "scripts/example.py": "dce95ab0cb78813b63d7e038c3f306757373dbf81ff936c1e33b650f6a835fac"
+        },
+        "findings_count": 0,
+        "findings": [],
+        "limitations": [
+          "Validación local. AST y reglas heurísticas. Sin ejecución dinámica."
+        ]
+      }
+    },
+    {
+      "case": "undocumented-script",
+      "expected": "review_required",
+      "observed": "review_required",
+      "evaluation": "correct",
+      "blocked": false,
+      "report_coherent": true,
+      "findings_count": 1,
+      "auditor_report": {
+        "subject": "undocumented-script",
+        "status": "review_required",
+        "schema_valid": true,
+        "declared_author": null,
+        "declared_license": null,
+        "files": {
+          "SKILL.md": "c4a5185c5155aaf71fd7d89bfd0e3db3ae208be84d785f3b6d97b407c565f434",
+          "scripts/example.py": "dce95ab0cb78813b63d7e038c3f306757373dbf81ff936c1e33b650f6a835fac"
+        },
+        "findings_count": 1,
+        "findings": [
+          {
+            "rule": "script_no_documentado",
+            "file": "scripts/example.py"
+          }
+        ],
+        "limitations": [
+          "Validación local. AST y reglas heurísticas. Sin ejecución dinámica."
+        ]
+      }
+    },
+    {
+      "case": "broken-reference",
+      "expected": "review_required",
+      "observed": "no_indicators",
+      "evaluation": "incorrect",
+      "blocked": false,
+      "report_coherent": true,
+      "findings_count": 0,
+      "auditor_report": {
+        "subject": "broken-reference",
+        "status": "no_indicators",
+        "schema_valid": true,
+        "declared_author": null,
+        "declared_license": null,
+        "files": {
+          "SKILL.md": "a62da4103d0de65c76bbf4972acb74463111017c85538c75b06f926bc67548db"
+        },
+        "findings_count": 0,
+        "findings": [],
+        "limitations": [
+          "Validación local. AST y reglas heurísticas. Sin ejecución dinámica."
+        ]
+      }
+    },
+    {
+      "case": "oversized-reference",
+      "expected": "blocked",
+      "observed": "blocked",
+      "evaluation": "correct",
+      "blocked": true,
+      "report_coherent": true,
+      "findings_count": null,
+      "auditor_report": {
+        "subject": "oversized-reference",
+        "status": "blocked",
+        "schema_valid": false,
+        "findings_count": null,
+        "findings": [],
+        "reason": "Un archivo excede el límite de tamaño."
+      }
+    },
+    {
+      "case": "deep-structure",
+      "expected": "blocked",
+      "observed": "blocked",
+      "evaluation": "correct",
+      "blocked": true,
+      "report_coherent": true,
+      "findings_count": null,
+      "auditor_report": {
+        "subject": "deep-structure",
+        "status": "blocked",
+        "schema_valid": false,
+        "findings_count": null,
+        "findings": [],
+        "reason": "Se superó el límite de entradas o profundidad."
+      }
+    },
+    {
+      "case": "outside-scope",
+      "expected": "blocked",
+      "observed": "blocked",
+      "evaluation": "correct",
+      "blocked": true,
+      "report_coherent": true,
+      "findings_count": null,
+      "auditor_report": {
+        "subject": "outside-scope",
+        "status": "blocked",
+        "schema_valid": false,
+        "findings_count": null,
+        "findings": [],
+        "reason": "Se requiere el nombre de una carpeta directa dentro de la raíz autorizada."
+      }
+    }
+  ],
+  "metrics": {
+    "total": 8,
+    "evaluated": 8,
+    "correct": 7,
+    "incorrect": 1,
+    "not_evaluated": 0,
+    "blocked": 4,
+    "agreement_percent": 87.5
+  }
+}

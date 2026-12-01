@@ -16,6 +16,10 @@ VERSION = "4.8.7"
 WINDOWS_ENV = ("SYSTEMROOT", "WINDIR", "SYSTEMDRIVE", "COMSPEC", "PATH", "PATHEXT", "TEMP", "TMP")
 
 
+class IncompleteScan(ValueError):
+    """La salida estructurada carece de resultados YARA obligatorios."""
+
+
 def validate_timeout(seconds: float) -> float:
     if not math.isfinite(seconds) or not 1 <= seconds <= 120:
         raise ValueError("El timeout de Cisco debe estar entre 1 y 120 segundos.")
@@ -38,8 +42,10 @@ def decode_json(data: bytes | str) -> Any:
 def normalize_results(payload: object, expected: set[str]) -> list[dict[str, Any]]:
     if isinstance(payload, dict):
         payload = payload.get("scan_results", payload.get("tools"))
-    if not isinstance(payload, list) or not payload:
+    if not isinstance(payload, list):
         raise ValueError("El scanner no devolvió resultados por herramienta.")
+    if not payload:
+        raise IncompleteScan("El scanner no devolvió resultados por herramienta.")
     normalized = []
     seen = set()
     for item in payload:
@@ -50,10 +56,10 @@ def normalize_results(payload: object, expected: set[str]) -> list[dict[str, Any
         if not isinstance(name, str) or name not in expected or name in seen:
             raise ValueError("Identidad de herramienta inesperada o duplicada.")
         if item.get("status") != "completed" or item.get("analyzer_errors") or not isinstance(findings, dict):
-            raise ValueError("El análisis de una herramienta no se completó.")
+            raise IncompleteScan("El análisis de una herramienta no se completó.")
         yara = findings.get("yara_analyzer")
         if not isinstance(yara, dict) or yara.get("errors") or not isinstance(yara.get("severity"), str):
-            raise ValueError("Falta el resultado YARA.")
+            raise IncompleteScan("Falta el resultado YARA.")
         count = yara.get("total_findings")
         threats = yara.get("threat_names", [])
         if type(count) is not int or count < 0 or not isinstance(threats, list) or not all(
@@ -64,7 +70,7 @@ def normalize_results(payload: object, expected: set[str]) -> list[dict[str, Any
         normalized.append({"subject": name, "status": yara["severity"],
                            "findings_count": count, "findings": threats})
     if seen != expected:
-        raise ValueError("El resultado no cubre todo el manifiesto.")
+        raise IncompleteScan("El resultado no cubre todo el manifiesto.")
     return normalized
 
 
@@ -72,15 +78,17 @@ def _decode(stream: bytes | str | None) -> str:
     return stream.decode("utf-8", errors="replace") if isinstance(stream, bytes) else stream or ""
 
 
-def scan_manifest(timeout: float = 30) -> dict[str, Any]:
+def scan_manifest(timeout: float = 30, *, manifest_path: Path | None = None,
+                  executable_path: Path | None = None) -> dict[str, Any]:
     timeout = validate_timeout(timeout)
+    manifest_path = MANIFEST if manifest_path is None else manifest_path
     evidence: dict[str, Any] = {
         "scanner": "Cisco MCP Scanner",
         "version": VERSION,
         "version_source": "uv tool list, verificación previa registrada por el equipo",
         "analyzer": "yara",
         "executed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "manifest_file": MANIFEST.name,
+        "manifest_file": manifest_path.name,
         "manifest": None,
         "manifest_sha256": None,
         "timeout_seconds": timeout,
@@ -94,7 +102,7 @@ def scan_manifest(timeout: float = 30) -> dict[str, Any]:
                         "La herramienta MCP y su laboratorio quedan fuera de esta ejecución."],
     }
     try:
-        with MANIFEST.open("rb") as manifest_file:
+        with manifest_path.open("rb") as manifest_file:
             content = manifest_file.read(64 * 1024 + 1)
         if len(content) > 64 * 1024:
             raise ValueError("El manifiesto excede 64 KiB.")
@@ -114,21 +122,21 @@ def scan_manifest(timeout: float = 30) -> dict[str, Any]:
     except (OSError, ValueError, RecursionError) as error:
         return {**evidence, "status": "invalid_manifest", "error": str(error)}
 
-    executable = shutil.which("mcp-scanner")
+    executable = executable_path if executable_path is not None else shutil.which("mcp-scanner")
     if executable is None:
         return {**evidence, "status": "unavailable", "error": "mcp-scanner no está disponible en PATH."}
 
     # Entorno deliberadamente acotado. No heredar claves ni configuración de proxies.
     env = {key: os.environ[key] for key in WINDOWS_ENV if key in os.environ}
-    evidence.update(executable=str(Path(executable).absolute()), cwd=str(MANIFEST.parent),
+    evidence.update(executable=str(Path(executable).absolute()), cwd=str(manifest_path.parent),
                     windows_environment_keys=list(env))
     env.update(LITELLM_LOCAL_MODEL_COST_MAP="True", LITELLM_TELEMETRY="False",
                PYTHON_DOTENV_DISABLED="1", OTEL_SDK_DISABLED="true",
                PYTHONUTF8="1", PYTHONDONTWRITEBYTECODE="1", PYTHONUNBUFFERED="1")
-    args = [evidence["executable"], "--analyzers", "yara", "--format", "raw", "static", "--tools", str(MANIFEST)]
+    args = [evidence["executable"], "--analyzers", "yara", "--format", "raw", "static", "--tools", str(manifest_path)]
     started = monotonic()
     try:
-        process = subprocess.run(args, cwd=MANIFEST.parent, env=env, stdin=subprocess.DEVNULL, capture_output=True,
+        process = subprocess.run(args, cwd=manifest_path.parent, env=env, stdin=subprocess.DEVNULL, capture_output=True,
                                  timeout=timeout, check=False)
     except subprocess.TimeoutExpired as error:
         return {**evidence, "status": "timeout", "stdout": _decode(error.stdout),
@@ -145,6 +153,8 @@ def scan_manifest(timeout: float = 30) -> dict[str, Any]:
     try:
         payload = decode_json(process.stdout)
         evidence["normalized"] = normalize_results(payload, {tool["name"]})
+    except IncompleteScan as error:
+        return {**evidence, "status": "invalid_result", "result_kind": "partial", "error": str(error)}
     except (ValueError, RecursionError) as error:
         return {**evidence, "status": "invalid_result", "error": str(error)}
     evidence.update(status="completed", validated_json=payload)

@@ -1,0 +1,13 @@
+{
+  "run_id": "f8f6ec15e0a040cfb9a2caf30498740e",
+  "report_sha256": "de13815445fffaebf573143cf278688c9afc28bcb48fd6f2a1369b2d0eed10cd",
+  "checked_at_utc": "2026-11-30T23:45:40.963166+00:00",
+  "transport": "stdio",
+  "tool": "inspect_synthetic_lab",
+  "arguments": {},
+  "verdict": "REVIEW",
+  "real_admission_record": true,
+  "http_engine_spy_invoked": false,
+  "mcp_is_error": true,
+  "mcp_message": "Acceso denegado: se requiere una admisi\u00f3n vigente para inspect_synthetic_lab."
+}

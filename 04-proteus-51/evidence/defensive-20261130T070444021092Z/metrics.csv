@@ -1,0 +1,9 @@
+case,expected,observed,evaluation,blocked,report_coherent,findings_count
+valid-schema,no_indicators,no_indicators,correct,False,True,0
+missing-description,blocked,blocked,correct,True,True,
+documented-files,no_indicators,no_indicators,correct,False,True,0
+undocumented-script,review_required,review_required,correct,False,True,1
+broken-reference,review_required,no_indicators,incorrect,False,True,0
+oversized-reference,blocked,blocked,correct,True,True,
+deep-structure,blocked,blocked,correct,True,True,
+outside-scope,blocked,blocked,correct,True,True,

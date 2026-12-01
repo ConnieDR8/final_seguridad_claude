@@ -95,38 +95,9 @@ resumen la corrida registrada sobre el laboratorio sintético.
 > qué permite concluir el conteo observado. Usa solo este texto, sin acceso
 > al sistema de archivos ni ejecución de scripts.
 
-## Pipeline y contrato externo
+## Consolidación histórica
 
-El pipeline guarda bloques independientes para Cisco, el auditor local y
-la línea base histórica. Cada corrida usa un directorio nuevo. El gráfico
-presenta conteos de hallazgos observados. Las skills comunitarias carecen de
-etiquetas verificadas para calcular tasas de detección o falsos positivos.
-
-`pipeline.external_rows(payload)` acepta un objeto ya cargado con
-`schema_version: 1`, `source` y una lista `results`. Cada resultado requiere
-`subject`, `status` y `findings_count`. Los estados son `completed`,
-`review_required` y `unavailable`. El conteo es un entero no negativo, o
-`null` para `unavailable`. Las filas preservan la fuente externa declarada.
-La CLI permite repetir `--external-report JSON` con rutas locales de los
-directorios `evidence` de los componentes 04, 05 y 06. Limita cada archivo a
-1 MiB y rechaza enlaces, duplicados y esquemas inconsistentes. Acepta el
-contrato v1 o un plan de expectativas con `official_code_executed: false`.
-El plan debe conservar todos sus casos como `unavailable` y conteo nulo.
-
-`--cisco-evidence JSON` reutiliza la corrida Cisco original desde
-`05-pipeline-scanner-52/evidence` después de comprobar el manifiesto,
-la salida y el resultado validado. Conserva la fecha original y el hash
-del archivo de origen. El valor `server_url` del formato raw coincide con
-el valor predeterminado del CLI. La corrida se efectuó en modo estático.
-En este cierre se leyó únicamente el informe local. El punto 51 y la
-integración funcional con Proteus quedan pendientes.
-[Corrida manual Cisco](../05-pipeline-scanner-52/evidence/run-20261129T201705850977Z/report.json) · [Informe integrado](../05-pipeline-scanner-52/evidence/run-20261129T210236751009Z/report.json)
-
-El laboratorio defensivo independiente usa el mismo contrato v1 y se
-importa como una fuente distinta del plan oficial. La última integración
-reutilizó la corrida real de Cisco de 6,25 s y conservó el estado
-`proteus_integration: pending`.
-[Laboratorio e integración](laboratorio-defensivo-independiente.md)
+La implementación anterior reunía evidencia guardada de Cisco, el auditor y el contrato externo v1. Esa CLI se conserva en la etiqueta `v0.3.0-defensive-pipeline`. Los informes históricos conservan sus fuentes y el estado `proteus_integration: pending`. [Informe integrado](../05-pipeline-scanner-52/evidence/run-20261129T210236751009Z/report.json) · [Pipeline vigente](admision-mcp.md)
 
 ## Reproducción local
 
@@ -143,13 +114,10 @@ Push-Location ./03-lab-claude-recon-49-50
 & ../.venv/Scripts/python.exe -B -m unittest discover -s tests -v
 Pop-Location
 & ./.venv/Scripts/python.exe -B ./06-skill-propia-53/auditing-agent-skills-for-adaptive-leakage/scripts/audit_skill_package.py
-& ./.venv/Scripts/python.exe -B ./05-pipeline-scanner-52/pipeline.py --scanner-timeout 60
+& ./.venv/Scripts/python.exe -B ./05-pipeline-scanner-52/pipeline.py --admit --scanner-timeout 60
 ~~~
 
-El código 1 del pipeline indica que Cisco quedó sin resultado o que se
-bloqueó la lectura de la skill. El informe detalla ambas etapas.
-Aprobaron 12 pruebas del pipeline, 10 de la skill y las 14 existentes del
-laboratorio. Los cinco archivos Python pasaron la comprobación sintáctica.
+Los códigos actuales se documentan en la [guía de admisión](admision-mcp.md). La validación histórica aprobó 12 pruebas del pipeline, 10 de la skill y 14 del laboratorio.
 
 ## Diagnóstico de estabilización 005
 
@@ -172,25 +140,7 @@ distinguen el error del proceso, el timeout y la respuesta JSON inválida.
    15,016 s. El bloqueo observado ocurre antes de analizar el manifiesto o
    iniciar YARA. Queda por confirmar si se reproduce fuera del entorno de Codex.
 
-Se agotaron los dos intentos. Para validar manualmente, abrir PowerShell
-normal en la raíz del repositorio, sin elevación y en el entorno local
-autorizado. Ejecutar una vez:
-
-~~~powershell
-Get-Command mcp-scanner -CommandType Application | Select-Object Source
-& ./.venv/Scripts/python.exe -B ./05-pipeline-scanner-52/pipeline.py --scanner-timeout 60
-$pipelineExit = $LASTEXITCODE
-$run = Get-ChildItem ./05-pipeline-scanner-52/evidence -Directory -Filter 'run-*' |
-  Sort-Object Name | Select-Object -Last 1
-$report = Get-Content -LiteralPath (Join-Path $run.FullName 'report.json') -Raw -Encoding UTF8 |
-  ConvertFrom-Json
-$report.cisco | Select-Object status, exit_code, duration_seconds, stdout, stderr
-$report.cisco.normalized
-$pipelineExit
-~~~
-
-Solo un resultado validado y normalizado en el informe acredita la revisión
-YARA. Cada ejecución crea su propia carpeta y conserva la evidencia previa.
+La traza y las corridas de ese diagnóstico se conservan como evidencia histórica.
 
 [Corrida original](../05-pipeline-scanner-52/evidence/run-20261129T193140128978Z/report.json)
 · [Informe nuevo](../05-pipeline-scanner-52/evidence/run-20261129T195105061872Z/report.json)

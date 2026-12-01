@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "source": "Laboratorio defensivo independiente Grupo 4, inspirado en Proteus",
+  "results": [
+    {
+      "subject": "valid-schema",
+      "status": "completed",
+      "findings_count": 0
+    },
+    {
+      "subject": "missing-description",
+      "status": "unavailable",
+      "findings_count": null
+    },
+    {
+      "subject": "documented-files",
+      "status": "completed",
+      "findings_count": 0
+    },
+    {
+      "subject": "undocumented-script",
+      "status": "review_required",
+      "findings_count": 1
+    },
+    {
+      "subject": "broken-reference",
+      "status": "review_required",
+      "findings_count": 0
+    },
+    {
+      "subject": "oversized-reference",
+      "status": "unavailable",
+      "findings_count": null
+    },
+    {
+      "subject": "deep-structure",
+      "status": "unavailable",
+      "findings_count": null
+    },
+    {
+      "subject": "outside-scope",
+      "status": "unavailable",
+      "findings_count": null
+    }
+  ]
+}

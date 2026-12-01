@@ -56,3 +56,8 @@ proteus-oficial/
 # Rejected Claude plugin package
 /03-lab-claude-recon-49-50/plugins/g4-cybersecurity.zip
 
+# Estado activo local de admisión MCP
+/05-pipeline-scanner-52/admission-evidence/current.json
+/05-pipeline-scanner-52/admission-evidence/.writer.lock
+/05-pipeline-scanner-52/admission-evidence/*/review.json
+

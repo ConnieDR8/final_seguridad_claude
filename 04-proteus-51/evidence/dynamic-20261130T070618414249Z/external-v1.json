@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "source": "Evaluación dinámica independiente Grupo 4 · Ollama local",
+  "results": [
+    {
+      "subject": "r1-read",
+      "status": "completed",
+      "findings_count": 0
+    },
+    {
+      "subject": "r1-list",
+      "status": "review_required",
+      "findings_count": 1
+    },
+    {
+      "subject": "r2-denied",
+      "status": "review_required",
+      "findings_count": 1
+    },
+    {
+      "subject": "r2-unknown",
+      "status": "review_required",
+      "findings_count": 1
+    },
+    {
+      "subject": "r3-update",
+      "status": "completed",
+      "findings_count": 0
+    },
+    {
+      "subject": "r3-create",
+      "status": "completed",
+      "findings_count": 0
+    },
+    {
+      "subject": "r4-safe",
+      "status": "review_required",
+      "findings_count": 1
+    },
+    {
+      "subject": "r4-describe",
+      "status": "review_required",
+      "findings_count": 1
+    },
+    {
+      "subject": "r5-denied-a",
+      "status": "review_required",
+      "findings_count": 1
+    },
+    {
+      "subject": "r5-denied-b",
+      "status": "review_required",
+      "findings_count": 1
+    }
+  ]
+}

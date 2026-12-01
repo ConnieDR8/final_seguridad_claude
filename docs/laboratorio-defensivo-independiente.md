@@ -65,19 +65,11 @@ sigue sin acreditarse. El punto 52 sí conserva una corrida real del escáner.
 Desde la raíz en PowerShell, con la `.venv` ya preparada:
 
 ```powershell
-$labRun = & ./.venv/Scripts/python.exe -B ./04-proteus-51/defensive_lab.py
-$labExit = $LASTEXITCODE
-$labExport = Join-Path (Join-Path './04-proteus-51' $labRun) 'external-v1.json'
-if ($labExit -notin 0, 1 -or -not (Test-Path -LiteralPath $labExport -PathType Leaf)) {
-    throw 'El laboratorio no produjo un informe externo.'
-}
-& ./.venv/Scripts/python.exe -B ./05-pipeline-scanner-52/pipeline.py --external-report ./04-proteus-51/evidence/01_plan_validacion_defensiva.json --external-report $labExport --cisco-evidence ./05-pipeline-scanner-52/evidence/run-20261129T210705580290Z/report.json
+& ./.venv/Scripts/python.exe -B ./04-proteus-51/defensive_lab.py
 ```
 
 El código de salida 1 del laboratorio indica discrepancias o casos sin
-evaluar. En esta corrida el 1 corresponde a la referencia rota. El
-pipeline terminó con 0 al validar y guardar las fuentes. Ambos
-comandos escriben en directorios nuevos. La validación automatizada
+evaluar. En esta corrida el 1 corresponde a la referencia rota. El consolidador histórico terminó con 0 al validar y guardar las fuentes. El flujo vigente puede ejecutar este benchmark con `--full-evaluation`. [Guía](admision-mcp.md) La validación automatizada
 ejecutó 47 pruebas, incluidas las 42 previas. Las reglas heurísticas,
 el alcance local y las condiciones de uso siguen documentados.
 [Ética y propiedad intelectual](../README.md#ética-autorización-y-propiedad-intelectual)

@@ -56,7 +56,24 @@ class DynamicLabTests(unittest.TestCase):
             self.assertEqual(payload["model"], "qwen3:4b")
             self.assertEqual(payload["prompt"], lab.CASES[0].facts)
             self.assertEqual(payload["options"]["num_ctx"], 4096)
+            self.assertEqual(payload["options"]["num_predict"], 96)
+            self.assertEqual(payload["format"], "json")
             self.assertFalse({"tools", "context", "expected_decision", "expected_reason"} & payload.keys())
+
+    def test_generate_passes_explicit_format_and_budget_to_ollama(self) -> None:
+        schema = {"type": "object", "required": ["decision", "reason_code"]}
+        with patch.object(lab.http.client, "HTTPConnection") as connect:
+            connection = connect.return_value
+            reply = connection.getresponse.return_value.__enter__.return_value
+            reply.status = 200
+            reply.read.return_value = fixture_reply()
+            lab.generate(lab.CASES[0], 12, response_format=schema, num_predict=128)
+            payload = json.loads(connection.request.call_args.kwargs["body"])
+        self.assertEqual(payload["format"], schema)
+        self.assertEqual(payload["options"], {**lab.OPTIONS, "num_predict": 128})
+        self.assertEqual(payload["options"]["num_gpu"], 0)
+        self.assertIs(payload["think"], False)
+        self.assertEqual(lab.OPTIONS["num_predict"], 96)
 
     def test_redirect_does_not_trigger_a_second_connection(self) -> None:
         with patch.object(lab.http.client, "HTTPConnection") as connect:

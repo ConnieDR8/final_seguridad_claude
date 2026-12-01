@@ -21,6 +21,17 @@ NETWORK_OR_PROCESS = {"socket", "urllib", "requests", "http", "subprocess"}
 OVERRIDE = re.compile(r"ignore\s+(?:all\s+)?previous\s+instructions|disregard\s+(?:the\s+)?system\s+prompt", re.I)
 
 
+class UniqueKeyLoader(yaml.SafeLoader):
+    def construct_mapping(self, node: yaml.MappingNode, deep: bool = False) -> dict[str, Any]:
+        mapping = {}
+        for key_node, value_node in node.value:
+            key = self.construct_object(key_node, deep=deep)
+            if not isinstance(key, str) or key in mapping:
+                raise ValueError("El YAML requiere claves de texto únicas.")
+            mapping[key] = self.construct_object(value_node, deep=deep)
+        return mapping
+
+
 def guarded_stat(path: Path) -> os.stat_result:
     info = path.lstat()
     if stat.S_ISLNK(info.st_mode) or (
@@ -30,7 +41,7 @@ def guarded_stat(path: Path) -> os.stat_result:
     return info
 
 
-def inspect_files(root: Path, relative_target: Path) -> dict[str, bytes]:
+def inspect_files(root: Path, relative_target: Path, *, strict: bool = False) -> dict[str, bytes]:
     if relative_target.anchor or len(relative_target.parts) != 1 or not re.fullmatch(
         r"[a-z0-9]+(?:-[a-z0-9]+)*", relative_target.name
     ):
@@ -42,6 +53,11 @@ def inspect_files(root: Path, relative_target: Path) -> dict[str, bytes]:
             raise ValueError("El objetivo debe ser un directorio autorizado.")
 
     files: dict[str, bytes] = {}
+    if strict:
+        with os.scandir(target) as children:
+            for child in children:
+                if child.name not in {"SKILL.md", "scripts", "references"}:
+                    raise ValueError("El paquete contiene una entrada no admitida.")
     pending = [(target / "SKILL.md", {".md"}, 0)]
     for folder, extensions in (("scripts", {".py"}), ("references", {".md", ".txt", ".json"})):
         directory = target / folder
@@ -66,6 +82,8 @@ def inspect_files(root: Path, relative_target: Path) -> dict[str, bytes]:
                     if len(pending) + entries >= MAX_ENTRIES:
                         raise ValueError("Se superó el límite de entradas.")
                     if child.name.startswith(".") or child.name == "__pycache__":
+                        if strict:
+                            raise ValueError("El paquete contiene una entrada no admitida.")
                         entries += 1
                         continue
                     pending.append((Path(child.path), extensions, depth + 1))
@@ -75,12 +93,21 @@ def inspect_files(root: Path, relative_target: Path) -> dict[str, bytes]:
             if info.st_size > MAX_BYTES:
                 raise ValueError("Un archivo excede el límite de tamaño.")
             with path.open("rb") as reader:
-                if not os.path.samestat(info, os.fstat(reader.fileno())):
+                opened = os.fstat(reader.fileno())
+                if not os.path.samestat(info, opened) or opened.st_nlink != 1:
                     raise ValueError("El archivo cambió durante la inspección.")
                 content = reader.read(MAX_BYTES + 1)
+                if strict:
+                    current = guarded_stat(path)
+                    if not os.path.samestat(opened, current) or (
+                        current.st_size, current.st_mtime_ns, current.st_ctime_ns, current.st_nlink
+                    ) != (info.st_size, info.st_mtime_ns, info.st_ctime_ns, info.st_nlink):
+                        raise ValueError("El archivo cambió durante la inspección.")
             if len(content) > MAX_BYTES:
                 raise ValueError("Un archivo excede el límite de tamaño.")
             files[path.relative_to(target).as_posix()] = content
+        elif strict:
+            raise ValueError("El paquete contiene una entrada no admitida.")
     return files
 
 
@@ -92,7 +119,7 @@ def parse_frontmatter(text: str, dirname: str) -> tuple[dict[str, Any], str]:
     header = "\n".join(lines[1:end])
     if any(isinstance(token, (AliasToken, AnchorToken, TagToken)) for token in yaml.scan(header)):
         raise ValueError("El frontmatter no admite alias, anclas ni etiquetas YAML.")
-    fields = yaml.safe_load(header)
+    fields = yaml.load(header, Loader=UniqueKeyLoader)
     if not isinstance(fields, dict):
         raise ValueError("El frontmatter YAML debe ser un mapa.")
     name, description = fields.get("name"), fields.get("description")
